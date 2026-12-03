@@ -5,7 +5,7 @@
 
   /* ===== EDIT THESE TWO LINES (copy them from your old admin.js) ===== */
   const CLIENT_ID = '45397375888-0c26f3h05fdqrq2o9sl3tnhl7hpnd5et.apps.googleusercontent.com';   // <-- EDIT
-  const ENDPOINT = 'https://rollaword-auth.gerardogala1959.workers.dev';
+  const ENDPOINT = 'https://rollaword-blogfarm.gerardogala1959.workers.dev';   // <-- the FARM Worker (check this matches its address in Cloudflare)
   /* ==================================================================== */
 
   // what a post is allowed to contain
@@ -148,7 +148,7 @@
 
   let listPosts = [];
   let listFilter = 'all';
-  const TAG_LABEL = { coastline: 'Coastline', farmland: 'Farmland' };
+  const TAG_LABEL = { farmland: 'Farmland' };
 
   function showListFilter() {
     document.querySelectorAll('#list-filter button').forEach((b) => {
@@ -176,7 +176,7 @@
       return;
     }
     const shown = listPosts.filter((r) =>
-      listFilter === 'all' || (r.tags && r.tags.length ? r.tags : ['coastline']).indexOf(listFilter) >= 0);
+      listFilter === 'all' || (r.tags && r.tags.length ? r.tags : ['farmland']).indexOf(listFilter) >= 0);
     if (!shown.length) {
       box.textContent = 'No posts in this section yet.';
       return;
@@ -198,8 +198,7 @@
         t.textContent = r.title;
         const m = document.createElement('div');
         m.className = 'm';
-        m.textContent = niceDate(r.date) + ' · ' +
-          (r.tags && r.tags.length ? r.tags : ['coastline']).map((k) => TAG_LABEL[k]).join(' + ') + ' ';
+        m.textContent = niceDate(r.date) + ' ';
         if (r.draft) {
           const b = document.createElement('span');
           b.className = 'badge';
@@ -217,7 +216,7 @@
         if (!r.draft) {
           const a = document.createElement('a');
           a.className = 'view';
-          a.href = '/blogFarm/posts/' + encodeURIComponent(r.slug) + '.html';
+          a.href = '/posts/' + encodeURIComponent(r.slug) + '.html';
           a.target = '_blank';
           a.rel = 'noopener';
           a.textContent = 'View';
@@ -258,9 +257,9 @@
     $('summary-count').textContent = n + ' characters (aim for 100 to 160)';
   }
 
-  /* ---------- tags: Coastline and Farmland ---------- */
+  /* ---------- tag: every post on this blog is Farmland ---------- */
 
-  let tags = ['coastline'];
+  let tags = ['farmland'];
 
   function showTags() {
     document.querySelectorAll('#tag-buttons button').forEach((b) => {
@@ -272,8 +271,7 @@
   }
 
   function setTags(list) {
-    const clean = ['coastline', 'farmland'].filter((k) => (list || []).indexOf(k) >= 0);
-    tags = clean.length ? clean : ['coastline'];
+    tags = ['farmland'];   // always Farmland, whatever the post had before
     showTags();
   }
 
@@ -502,7 +500,7 @@
     if (f.summary.length < 20 || f.summary.length > 300) {
       return toast('The short description needs 20 to 300 characters (now ' + f.summary.length + ').', true);
     }
-    if (!tags.length) return toast('Please choose Coastline, Farmland or both.', true);
+    if (!tags.length) return toast('Please choose Farmland.', true);
     if (post.cover && !f.coverAlt) return toast('Please describe the cover photo in a few words.', true);
     if (!f.body || !f.body.replace(/<[^>]*>/g, '').trim() && f.body.indexOf('<img') < 0) return toast('The post is empty.', true);
     if (/src\s*=\s*["']data:/i.test(f.body)) return toast('A photo has not finished uploading. Please wait a moment and try again.', true);
@@ -545,7 +543,7 @@
   }
 
   async function rebuildAll() {
-    if (!confirm('Rebuild every blog page from blogFarm/template.html? This takes a moment.')) return;
+    if (!confirm('Rebuild every blog page from template.html? This takes a moment.')) return;
     $('rebuild').disabled = true;
     try {
       let offset = 0;
