@@ -216,7 +216,7 @@
         if (!r.draft) {
           const a = document.createElement('a');
           a.className = 'view';
-          a.href = '/posts/' + encodeURIComponent(r.slug) + '.html';
+          a.href = 'posts/' + encodeURIComponent(r.slug) + '.html';
           a.target = '_blank';
           a.rel = 'noopener';
           a.textContent = 'View';
