@@ -345,11 +345,11 @@
    "date": "2026-12-04",
    "image": "/FarmBlog/images/1796368597279-1000016811.jpg",
    "imageAlt": "Goats and ducks",
-   "draft": true,
+   "draft": false,
    "tags": [
     "farmland"
    ],
-   "modified": "2026-12-04T07:18:06.195Z"
+   "modified": "2026-12-04T07:18:19.871Z"
   }
  ]
 }
