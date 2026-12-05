@@ -125,6 +125,20 @@
     "farmland"
    ],
    "modified": "2026-12-04T07:19:23.525Z"
+  },
+  {
+   "slug": "2026-12-05-ducks-mating",
+   "title": "Ducks Mating",
+   "author": "Gerardo Gala",
+   "summary": "Duck mating as part of nature",
+   "date": "2026-12-05",
+   "image": "/FarmBlog/images/1796433312383-1000016844.jpg",
+   "imageAlt": "Duck mating",
+   "draft": true,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-05T01:16:02.190Z"
   }
  ]
 }
