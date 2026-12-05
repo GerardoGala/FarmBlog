@@ -129,16 +129,16 @@
   {
    "slug": "2026-12-05-ducks-mating",
    "title": "Ducks Mating",
-   "author": "Gerardo Gala",
+   "author": "Lucas Timothy",
    "summary": "Learn when ducks begin laying eggs, how fertilization occurs, and how long duck eggs take to hatch into ducklings 🐥.",
    "date": "2026-12-05",
    "image": "/FarmBlog/images/1796433312383-1000016844.jpg",
    "imageAlt": "Duck mating",
-   "draft": true,
+   "draft": false,
    "tags": [
     "farmland"
    ],
-   "modified": "2026-12-05T01:55:53.258Z"
+   "modified": "2026-12-05T01:56:07.174Z"
   }
  ]
 }
