@@ -153,6 +153,20 @@
     "farmland"
    ],
    "modified": "2026-12-05T08:44:23.655Z"
+  },
+  {
+   "slug": "2026-12-07-patio-roof-project",
+   "title": "Patio Roof Project",
+   "author": "Gerardo Gala",
+   "summary": "Expense Report on the Patio Roof Repair",
+   "date": "2026-12-07",
+   "image": "/FarmBlog/images/1796630425295-1000016948.jpg",
+   "imageAlt": "Receipt",
+   "draft": true,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-07T08:01:12.371Z"
   }
  ]
 }
