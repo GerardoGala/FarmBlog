@@ -141,20 +141,6 @@
    "modified": "2026-12-05T01:56:07.174Z"
   },
   {
-   "slug": "2026-12-07-patio-roof-project",
-   "title": "Patio Roof Project",
-   "author": "Gerardo Gala",
-   "summary": "Expense Report on the Patio Roof Repair",
-   "date": "2026-12-07",
-   "image": "/FarmBlog/images/1796630425295-1000016948.jpg",
-   "imageAlt": "Receipt",
-   "draft": true,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-07T08:01:27.587Z"
-  },
-  {
    "slug": "2026-12-05-jacob-collecting-coconuts",
    "title": "Jacob Collecting Coconuts",
    "author": "Lucas Timothy",
@@ -167,6 +153,20 @@
     "farmland"
    ],
    "modified": "2026-12-09T06:35:56.347Z"
+  },
+  {
+   "slug": "2026-12-07-patio-roof-project",
+   "title": "Patio Roof Project",
+   "author": "Lucas Timothy",
+   "summary": "Material costs and hardware receipt breakdown for the patio roof repair project, including green roof panels, lumber, umbrella nails, and sealant.",
+   "date": "2026-12-07",
+   "image": "/FarmBlog/images/1796630425295-1000016948.jpg",
+   "imageAlt": "Receipt",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-09T06:40:18.489Z"
   }
  ]
 }
