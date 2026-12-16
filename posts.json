@@ -167,6 +167,20 @@
     "farmland"
    ],
    "modified": "2026-12-09T06:40:18.489Z"
+  },
+  {
+   "slug": "2026-12-16-cassava-plant",
+   "title": "Cassava Plant",
+   "author": "Gerardo Gala",
+   "summary": "Cassava plants planted about 5 months ago",
+   "date": "2026-12-16",
+   "image": "/FarmBlog/images/1797379314691-1000017175.jpg",
+   "imageAlt": "Cassava plant",
+   "draft": true,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-16T00:04:00.815Z"
   }
  ]
 }
