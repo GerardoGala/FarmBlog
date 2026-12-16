@@ -181,6 +181,20 @@
     "farmland"
    ],
    "modified": "2026-12-16T00:06:37.504Z"
+  },
+  {
+   "slug": "2026-12-16-fence-at-the-ravine",
+   "title": "Fence at the Ravine",
+   "author": "Gerardo Gala",
+   "summary": "Fence at the Racine to keep the goats on one side of the ravine",
+   "date": "2026-12-16",
+   "image": "/FarmBlog/images/1797387972079-1000017176.jpg",
+   "imageAlt": "Gate",
+   "draft": true,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-16T02:27:04.251Z"
   }
  ]
 }
