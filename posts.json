@@ -195,6 +195,20 @@
     "farmland"
    ],
    "modified": "2026-12-16T02:27:04.251Z"
+  },
+  {
+   "slug": "2026-12-17-harvested-banana",
+   "title": "Harvested Banana",
+   "author": "Lucas Orciga Rebati",
+   "summary": "Freshly harvested bananas, showing their natural color and the results of growing and caring for banana plants. 🍌",
+   "date": "2026-12-17",
+   "image": "/FarmBlog/images/1797485109052-1000008973.jpg",
+   "imageAlt": "Harvested Banana",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-17T05:26:54.015Z"
   }
  ]
 }
