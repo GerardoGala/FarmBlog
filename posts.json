@@ -183,20 +183,6 @@
    "modified": "2026-12-16T00:06:37.504Z"
   },
   {
-   "slug": "2026-12-16-fence-at-the-ravine",
-   "title": "Fence at the Ravine",
-   "author": "Gerardo Gala",
-   "summary": "Fence at the Racine to keep the goats on one side of the ravine",
-   "date": "2026-12-16",
-   "image": "/FarmBlog/images/1797387972079-1000017176.jpg",
-   "imageAlt": "Gate",
-   "draft": true,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-16T02:27:04.251Z"
-  },
-  {
    "slug": "2026-12-17-harvested-banana",
    "title": "Harvested Banana",
    "author": "Lucas Orciga Rebati",
@@ -209,6 +195,20 @@
     "farmland"
    ],
    "modified": "2026-12-17T05:28:11.647Z"
+  },
+  {
+   "slug": "2026-12-16-fence-at-the-ravine",
+   "title": "Fence at the Ravine",
+   "author": "Lucas Timothy",
+   "summary": "A wooden gate built near the ravine to keep goats safely inside the grazing area and prevent them from wandering away.",
+   "date": "2026-12-16",
+   "image": "/FarmBlog/images/1797387972079-1000017176.jpg",
+   "imageAlt": "Gate",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-17T09:49:08.211Z"
   }
  ]
 }
