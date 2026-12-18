@@ -251,6 +251,20 @@
     "farmland"
    ],
    "modified": "2026-12-18T01:30:28.665Z"
+  },
+  {
+   "slug": "2026-12-18-papaya-plant",
+   "title": "Papaya Plant",
+   "author": "Lucas Timothy",
+   "summary": "A papaya plant grows with large green leaves and produces nutritious fruits that can be eaten fresh when ripe.",
+   "date": "2026-12-18",
+   "image": "/FarmBlog/images/1797562343522-1000008988.jpg",
+   "imageAlt": "Papaya Plant",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-18T02:56:02.586Z"
   }
  ]
 }
