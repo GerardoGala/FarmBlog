@@ -265,6 +265,20 @@
     "farmland"
    ],
    "modified": "2026-12-18T02:56:10.946Z"
+  },
+  {
+   "slug": "2026-12-18-avocado-tree",
+   "title": "Avocado Tree",
+   "author": "Lucas Timothy",
+   "summary": "An avocado tree with fresh green leaves growing in a garden, showing the importance of proper care and maintenance.",
+   "date": "2026-12-18",
+   "image": "/FarmBlog/images/1797567841051-1000008985.jpg",
+   "imageAlt": "Avocado Tree",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-18T04:29:01.139Z"
   }
  ]
 }
