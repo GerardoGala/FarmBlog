@@ -293,6 +293,20 @@
     "farmland"
    ],
    "modified": "2026-12-20T02:11:56.933Z"
+  },
+  {
+   "slug": "2026-12-20-tilapia-theif",
+   "title": "Tilapia Theif",
+   "author": "Lucas Timothy",
+   "summary": "Our tilapia have been stolen for the third time. Learn about the effects of fish theft and ways to protect our fish pond.",
+   "date": "2026-12-20",
+   "image": "/FarmBlog/images/1797741688792-863.jpg",
+   "imageAlt": "Green Tilapia Pond",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-20T04:48:28.669Z"
   }
  ]
 }
