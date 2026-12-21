@@ -391,6 +391,20 @@
     "farmland"
    ],
    "modified": "2026-12-21T23:31:44.806Z"
+  },
+  {
+   "slug": "2026-12-22-jujube-apple",
+   "title": "Jujube Apple",
+   "author": "Lucas Timothy",
+   "summary": "Growing Apple in the Philippines",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797895860292-1000017493.jpg",
+   "imageAlt": "We have tropical apples at the farm",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-21T23:35:37.377Z"
   }
  ]
 }
