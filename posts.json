@@ -309,20 +309,6 @@
    "modified": "2026-12-21T00:52:19.811Z"
   },
   {
-   "slug": "2026-12-21-banana-fruit",
-   "title": "Banana Fruit",
-   "author": "Lucas Timothy",
-   "summary": "Bananas grow in bunches on tropical plants and provide nutritious fruits that are commonly eaten around the world.",
-   "date": "2026-12-21",
-   "image": "/FarmBlog/images/1797829973387-1000017478.jpg",
-   "imageAlt": "Banana Fruit: Growing and Caring for Banana Plants",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-21T05:35:31.563Z"
-  },
-  {
    "slug": "2026-12-21-jacob-the-ambidextrous-carpenter",
    "title": "Jacob the Ambidextrous Carpenter",
    "author": "Lucas Timothy",
@@ -349,6 +335,20 @@
     "farmland"
    ],
    "modified": "2026-12-21T05:51:52.802Z"
+  },
+  {
+   "slug": "2026-12-21-banana-fruit",
+   "title": "Banana Fruit Harvest",
+   "author": "Lucas Timothy",
+   "summary": "Bananas grow in bunches on tropical plants and provide nutritious fruits that are commonly eaten around the world.",
+   "date": "2026-12-21",
+   "image": "/FarmBlog/images/1797829973387-1000017478.jpg",
+   "imageAlt": "Banana Fruit: Growing and Caring for Banana Plants",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-21T05:59:49.535Z"
   }
  ]
 }
