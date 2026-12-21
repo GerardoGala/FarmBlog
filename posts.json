@@ -363,6 +363,20 @@
     "farmland"
    ],
    "modified": "2026-12-21T22:44:58.018Z"
+  },
+  {
+   "slug": "2026-12-22-kamote",
+   "title": "Kamote",
+   "author": "Lucas Timothy",
+   "summary": "Kamote near the house",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797894253875-1000017486.jpg",
+   "imageAlt": "Kamote Plant",
+   "draft": true,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-21T23:07:28.657Z"
   }
  ]
 }
