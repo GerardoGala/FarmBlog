@@ -225,20 +225,6 @@
    "modified": "2026-12-18T01:22:17.276Z"
   },
   {
-   "slug": "2026-12-18-green-pomegranate-plant-growing-in-a-garden",
-   "title": "Green pomegranate plant growing in a garden.",
-   "author": "Lucas Timothy",
-   "summary": "Learn about pomegranate, its growth, reproduction, harvesting, and the proper ways to care for this fruit-bearing plant.",
-   "date": "2026-12-18",
-   "image": "/FarmBlog/images/1797557044147-1000008992.jpg",
-   "imageAlt": "Green pomegranate plant growing in a garden.",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-18T01:30:28.665Z"
-  },
-  {
    "slug": "2026-12-16-cassava-plant",
    "title": "Cassava Plant",
    "author": "Gerardo Gala",
@@ -349,6 +335,20 @@
     "farmland"
    ],
    "modified": "2026-12-21T06:04:26.539Z"
+  },
+  {
+   "slug": "2026-12-18-green-pomegranate-plant-growing-in-a-garden",
+   "title": "Green pomegranate plant growing in a garden.",
+   "author": "Lucas Timothy",
+   "summary": "Learn about pomegranate, its growth, reproduction, harvesting, and the proper ways to care for this fruit-bearing plant.",
+   "date": "2026-12-18",
+   "image": "/FarmBlog/images/1797557044147-1000008992.jpg",
+   "imageAlt": "Green pomegranate plant growing in a garden.",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-21T06:05:05.039Z"
   }
  ]
 }
