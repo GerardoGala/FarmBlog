@@ -405,6 +405,20 @@
     "farmland"
    ],
    "modified": "2026-12-21T23:35:46.581Z"
+  },
+  {
+   "slug": "2026-12-22-mangoes",
+   "title": "Mangoes",
+   "author": "Lucas Timothy",
+   "summary": "Mango #1 mango mango",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797896217396-1000017496.jpg",
+   "imageAlt": "Mangoes are sweet . Sweet",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-21T23:38:29.712Z"
   }
  ]
 }
