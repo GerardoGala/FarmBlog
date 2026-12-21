@@ -281,20 +281,6 @@
    "modified": "2026-12-18T07:49:03.549Z"
   },
   {
-   "slug": "2026-12-20-ducks-and-avian-flu",
-   "title": "Ducks and Avian Flu",
-   "author": "Lucas Timothy",
-   "summary": "Learn how avian flu affects ducks, how it spreads, and how proper care can help protect them from the disease.",
-   "date": "2026-12-20",
-   "image": "",
-   "imageAlt": "",
-   "draft": true,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-20T02:11:56.933Z"
-  },
-  {
    "slug": "2026-12-20-tilapia-theif",
    "title": "Tilapia Theif",
    "author": "Lucas Timothy",
@@ -307,6 +293,20 @@
     "farmland"
    ],
    "modified": "2026-12-20T04:48:28.669Z"
+  },
+  {
+   "slug": "2026-12-20-ducks-and-avian-flu",
+   "title": "Ducks and Avian Flu",
+   "author": "Lucas Timothy",
+   "summary": "Learn how avian flu affects ducks, how it spreads, and how proper care can help protect them from the disease.",
+   "date": "2026-12-20",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-21T00:52:19.811Z"
   }
  ]
 }
