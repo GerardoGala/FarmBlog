@@ -253,20 +253,6 @@
    "modified": "2026-12-18T02:56:10.946Z"
   },
   {
-   "slug": "2026-12-18-avocado-tree",
-   "title": "Avocado Tree",
-   "author": "Lucas Timothy",
-   "summary": "An avocado tree with fresh green leaves growing in a garden, showing the importance of proper care and maintenance.",
-   "date": "2026-12-18",
-   "image": "/FarmBlog/images/1797567841051-1000008985.jpg",
-   "imageAlt": "Avocado Tree",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-18T04:29:07.523Z"
-  },
-  {
    "slug": "2026-12-16-cassava-plant",
    "title": "Cassava Plant",
    "author": "Gerardo Gala",
@@ -349,6 +335,20 @@
     "farmland"
    ],
    "modified": "2026-12-21T05:59:57.638Z"
+  },
+  {
+   "slug": "2026-12-18-avocado-tree",
+   "title": "Avocado Tree",
+   "author": "Lucas Timothy",
+   "summary": "An avocado tree with fresh green leaves growing in a garden, showing the importance of proper care and maintenance.",
+   "date": "2026-12-18",
+   "image": "/FarmBlog/images/1797567841051-1000008985.jpg",
+   "imageAlt": "Avocado Tree",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-21T06:03:35.974Z"
   }
  ]
 }
