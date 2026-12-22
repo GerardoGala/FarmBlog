@@ -337,20 +337,6 @@
    "modified": "2026-12-21T06:11:12.318Z"
   },
   {
-   "slug": "2026-12-22-kamote",
-   "title": "Kamote",
-   "author": "Lucas Timothy",
-   "summary": "Kamote near the house",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797894253875-1000017486.jpg",
-   "imageAlt": "Kamote Plant",
-   "draft": true,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-21T23:07:28.657Z"
-  },
-  {
    "slug": "2026-12-22-ube-near-the-house",
    "title": "Ube near the house",
    "author": "Lucas Timothy",
@@ -475,6 +461,20 @@
     "farmland"
    ],
    "modified": "2026-12-22T09:59:46.511Z"
+  },
+  {
+   "slug": "2026-12-22-kamote",
+   "title": "Kamote",
+   "author": "Lucas Timothy",
+   "summary": "Kamote plants are growing near the house, spreading their green vines and leaves across the ground as they continue to develop.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797894253875-1000017486.jpg",
+   "imageAlt": "Kamote Plant",
+   "draft": true,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-22T10:01:50.957Z"
   }
  ]
 }
