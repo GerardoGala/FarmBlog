@@ -435,20 +435,6 @@
    "modified": "2026-12-21T23:41:04.392Z"
   },
   {
-   "slug": "2026-12-22-aratelis-growing-season",
-   "title": "Aratelis Fruiting ing Season",
-   "author": "Lucas Timothy",
-   "summary": "Aratiles is a small, sweet red fruit that grows on trees and is commonly enjoyed during its fruiting season in the Philippines.",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797897183910-1000017501.jpg",
-   "imageAlt": "Aratelis",
-   "draft": true,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-22T03:03:29.674Z"
-  },
-  {
    "slug": "2026-12-22-yero-delivery",
    "title": "Yero Delivery",
    "author": "Lucas Timothy",
@@ -475,6 +461,20 @@
     "farmland"
    ],
    "modified": "2026-12-22T08:18:04.647Z"
+  },
+  {
+   "slug": "2026-12-22-aratelis-growing-season",
+   "title": "Aratelis Fruiting Season",
+   "author": "Lucas Timothy",
+   "summary": "Aratiles is a small, sweet red fruit that grows on trees and is commonly enjoyed during its fruiting season in the Philippines.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797897183910-1000017501.jpg",
+   "imageAlt": "Aratelis",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-22T09:56:07.370Z"
   }
  ]
 }
