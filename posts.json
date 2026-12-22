@@ -447,6 +447,20 @@
     "farmland"
    ],
    "modified": "2026-12-22T03:03:29.674Z"
+  },
+  {
+   "slug": "2026-12-22-yero-delivery",
+   "title": "Yero Delivery",
+   "author": "Lucas Timothy",
+   "summary": "Yero Delivery test test",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797927345667-1000017515.jpg",
+   "imageAlt": "Test",
+   "draft": true,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-22T08:16:12.216Z"
   }
  ]
 }
