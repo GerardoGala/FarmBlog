@@ -449,20 +449,6 @@
    "modified": "2026-12-23T01:01:07.682Z"
   },
   {
-   "slug": "2026-12-22-mangoes",
-   "title": "Mangoes",
-   "author": "Lucas Timothy",
-   "summary": "Mango trees are growing at our farm, producing fresh green leaves and developing into fruit-bearing trees that can provide delicious mangoes.",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797896217396-1000017496.jpg",
-   "imageAlt": "Mangoes are sweet . Sweet",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-23T06:00:04.415Z"
-  },
-  {
    "slug": "2026-12-16-cassava-plant",
    "title": "Cassava Plant",
    "author": "Gerardo Gala",
@@ -475,6 +461,20 @@
     "farmland"
    ],
    "modified": "2026-12-23T06:00:33.949Z"
+  },
+  {
+   "slug": "2026-12-22-mangoes",
+   "title": "Mangoes",
+   "author": "Lucas Timothy",
+   "summary": "Mango trees are growing at our farm, producing fresh green leaves and developing into fruit-bearing trees that can provide delicious mangoes.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797896217396-1000017496.jpg",
+   "imageAlt": "Mango Plant",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-23T06:01:00.412Z"
   }
  ]
 }
