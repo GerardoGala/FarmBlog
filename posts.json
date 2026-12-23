@@ -211,20 +211,6 @@
    "modified": "2026-12-18T01:15:55.471Z"
   },
   {
-   "slug": "2026-12-16-cassava-plant",
-   "title": "Cassava Plant",
-   "author": "Gerardo Gala",
-   "summary": "Cassava plants planted five months ago are growing well, with green leaves and developing roots ready for future harvesting.",
-   "date": "2026-12-16",
-   "image": "/FarmBlog/images/1797379314691-1000017175.jpg",
-   "imageAlt": "Cassava plant",
-   "draft": true,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-18T07:49:03.549Z"
-  },
-  {
    "slug": "2026-12-20-tilapia-theif",
    "title": "Tilapia Theif",
    "author": "Lucas Timothy",
@@ -475,6 +461,20 @@
     "farmland"
    ],
    "modified": "2026-12-23T06:00:04.415Z"
+  },
+  {
+   "slug": "2026-12-16-cassava-plant",
+   "title": "Cassava Plant",
+   "author": "Gerardo Gala",
+   "summary": "Cassava plants planted five months ago are growing well, with green leaves and developing roots ready for future harvesting.",
+   "date": "2026-12-16",
+   "image": "/FarmBlog/images/1797379314691-1000017175.jpg",
+   "imageAlt": "Cassava plant",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-23T06:00:28.267Z"
   }
  ]
 }
