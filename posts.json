@@ -351,20 +351,6 @@
    "modified": "2026-12-23T06:00:33.949Z"
   },
   {
-   "slug": "2026-12-22-mangoes",
-   "title": "Mangoes",
-   "author": "Lucas Timothy",
-   "summary": "Mango trees are growing at our farm, producing fresh green leaves and developing into fruit-bearing trees that can provide delicious mangoes.",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797896217396-1000017496.jpg",
-   "imageAlt": "Mango Plant",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-23T06:01:06.206Z"
-  },
-  {
    "slug": "2026-12-22-star-apple",
    "title": "Star Apple",
    "author": "Lucas Timothy",
@@ -489,6 +475,20 @@
     "plant"
    ],
    "modified": "2026-12-29T02:45:52.226Z"
+  },
+  {
+   "slug": "2026-12-22-mangoes",
+   "title": "Mangoes",
+   "author": "Lucas Timothy",
+   "summary": "Mango trees are growing at our farm, producing fresh green leaves and developing into fruit-bearing trees that can provide delicious mangoes.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797896217396-1000017496.jpg",
+   "imageAlt": "Mango Plant",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:46:12.573Z"
   }
  ]
 }
