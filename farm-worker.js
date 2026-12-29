@@ -17,7 +17,9 @@
     domain, set SITE to that domain and BASE to '' (nothing else needs to change), then press
     "Rebuild all pages" in the admin.
 
-  Every post on this blog is Farmland. Old photo paths (/images/..., /blog/images/...) are corrected
+  TAGS: type any tags in the admin (BlogEngine style). The tag cloud on the listing builds itself (tags.js).
+
+  Old photo paths (/images/..., /blog/images/...) are corrected
   automatically, and "Rebuild all pages" applies that to every existing post and page.
 
   Worker Variables and Secrets:
@@ -61,9 +63,8 @@ const MAX_IMAGE_B64 = 3 * 1024 * 1024;
 const REBUILD_BATCH = 25;
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
-// the only two tags: key (stored in posts.json) and the name shown to readers
-const TAG_KEYS = ['farmland'];
-const TAG_NAMES = { farmland: 'Farmland' };
+const MAX_TAGS = 8;
+const MAX_TAG_CHARS = 30;
 
 class Fail extends Error {
   constructor(status, message, conflict) {
@@ -122,13 +123,30 @@ function fill(str, map) {
   return str.replace(/\{\{([A-Z_]+)\}\}/g, (m, k) => (Object.prototype.hasOwnProperty.call(map, k) ? map[k] : ''));
 }
 
-/* ---------- the one tag ---------- */
+/* ---------- tags ---------- */
 
-// Every post on this blog is Farmland. The tag stays in posts.json only so the file keeps its usual shape.
-function postTags() { return ['farmland']; }
+// lower case, letters, numbers, spaces and hyphens only, no repeats
+function cleanTags(list) {
+  const out = [];
+  (Array.isArray(list) ? list : []).forEach((v) => {
+    const t = String(v).toLowerCase().replace(/[^\p{L}\p{M}\p{N} -]+/gu, ' ').replace(/\s+/g, ' ').trim().slice(0, MAX_TAG_CHARS).trim();
+    if (t && out.indexOf(t) < 0 && out.length < MAX_TAGS) out.push(t);
+  });
+  return out;
+}
 
-// How the listing LOOKS is in blog.css (an ordinary file in the repo).
+// a post saved before tags existed counts as farmland; an empty list means no tags
+function postTags(p) { return Array.isArray(p && p.tags) ? cleanTags(p.tags) : ['farmland']; }
+
+// How the listing and the tags LOOK is in blog.css (an ordinary file in the repo).
 const CSS_LINK = '<link rel="stylesheet" href="' + BASE + '/blog.css">';
+
+// the tags shown on a post page; tapping one opens the listing filtered by it
+function tagChips(p) {
+  const chips = postTags(p).map((t) =>
+    '<a class="sjc-tag" href="' + BASE + '/?tag=' + encodeURIComponent(t) + '">' + esc(t) + '</a>').join('');
+  return chips ? CSS_LINK + '<div class="sjc-tags">' + chips + '</div>' : '';
+}
 
 /* ---------- Google sign-in ---------- */
 
@@ -319,7 +337,7 @@ function renderPost(tpl, p, bodyHtml, nb) {
     DATE_ISO: p.date + 'T12:00',
     DATE_HUMAN: humanDate(p.date),
     BASE: BASE,
-    COVER: cover,
+    COVER: tagChips(p) + cover,
     BODY: fixBody(bodyHtml),
     PREV: p.draft ? '' : navHtml('prev', nb.prev),
     NEXT: p.draft ? '' : navHtml('next', nb.next)
@@ -333,13 +351,14 @@ function renderIndex(tpl, posts) {
     const img = p.image
       ? '<a href="' + url + '"><img src="' + esc(p.image) + '" alt="' + esc(p.imageAlt) + '" loading="lazy"></a>'
       : '';
-    return '<li class="sjc-item" data-tags="farmland">' + img + '<div><h2><a href="' + url + '">' + esc(p.title) + '</a></h2>' +
+    return '<li class="sjc-item" data-tags="' + esc(postTags(p).join('|')) + '">' + img + '<div><h2><a href="' + url + '">' + esc(p.title) + '</a></h2>' +
       '<p class="sjc-meta">' + esc(humanDate(p.date)) + ' &middot; ' + esc(p.author) + '</p><p>' + esc(p.summary) + '</p></div></li>';
   }).join('');
   const main = '<main class="post"><article class="content"><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper">' +
     '<h1>Blog <sup id="sjc-count">(' + list.length + ')</sup></h1></div></header></div><div class="entry-wrapper content__entry">' + CSS_LINK +
     (items ? '<ul class="sjc-list">' + items + '</ul>' : '') +
     '<p id="sjc-empty"' + (items ? ' style="display:none"' : '') + '>No posts here yet. Please check back soon.</p>' +
+    '<script defer src="' + BASE + '/tags.js"></script>' +
     '</div></article></main>';
 
   const a = tpl.indexOf(MAIN_START);
@@ -398,14 +417,8 @@ function checkMeta(m) {
   if (image && !IMAGE_RE.test(image)) throw new Fail(400, 'The cover photo is not valid.');
   if (image && (!imageAlt || imageAlt.length > 150)) throw new Fail(400, 'Please describe the cover photo in a few words.');
   const out = { title: title, author: author, summary: summary, date: date, image: image, imageAlt: image ? imageAlt : '', draft: m.draft === true };
-  // tags: this blog has only one, farmland.
-  // If it sends none at all (older editor page), save() keeps the post's current tags.
-  if (m.tags !== undefined) {
-    const sent = Array.isArray(m.tags) ? m.tags : [];
-    const clean = TAG_KEYS.filter((k) => sent.indexOf(k) >= 0);
-    if (!clean.length) throw new Fail(400, 'Please choose Farmland.');
-    out.tags = clean;
-  }
+  // if the editor sends no tag list at all (older editor page), save() keeps the post's current tags
+  if (m.tags !== undefined) out.tags = cleanTags(m.tags);
   return out;
 }
 
@@ -482,7 +495,7 @@ export default {
           if (!isNew && !exists) throw new Fail(404, 'That post no longer exists.');
 
           const entry = Object.assign({ slug: slug }, meta, { modified: new Date().toISOString() });
-          entry.tags = ['farmland'];
+          entry.tags = meta.tags || (current ? postTags(current) : []);
           const posts = old.filter((p) => p.slug !== slug).concat(entry);
           const before = exists ? neighbours(old, slug) : { prev: null, next: null };
           const after = neighbours(posts, slug);
@@ -522,7 +535,7 @@ export default {
 
       if (action === 'rebuild') {
         // Rebuilds every page from the template, a few posts at a time.
-        // The first batch also writes the tags into posts.json (every post becomes farmland).
+        // The first batch also writes the tags into posts.json (posts that have none become farmland).
         const offset = Math.max(0, parseInt(body.offset, 10) || 0);
         let result = null;
         await withRepo(env, async (repo) => {

@@ -257,36 +257,43 @@
     $('summary-count').textContent = n + ' characters (aim for 100 to 160)';
   }
 
-  /* ---------- tag: every post on this blog is Farmland ---------- */
+  /* ---------- tags: typed with commas, or tapped from the ones already used ---------- */
 
-  let tags = ['farmland'];
+  function readTags() {
+    const out = [];
+    $('f-tags').value.split(',').forEach((v) => {
+      const t = v.toLowerCase().replace(/\s+/g, ' ').trim();
+      if (t && out.indexOf(t) < 0) out.push(t);
+    });
+    return out;
+  }
 
-  function showTags() {
-    document.querySelectorAll('#tag-buttons button').forEach((b) => {
-      const on = tags.indexOf(b.dataset.tag) >= 0;
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      b.style.background = on ? '#006ABC' : '#fff';
-      b.style.color = on ? '#fff' : '#006ABC';
+  function showTagSuggestions() {
+    const box = $('tag-suggest');
+    const have = readTags();
+    const used = [];
+    listPosts.forEach((p) => (p.tags || []).forEach((t) => {
+      if (used.indexOf(t) < 0 && have.indexOf(t) < 0) used.push(t);
+    }));
+    box.textContent = '';
+    used.sort().forEach((t) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = '+ ' + t;
+      b.addEventListener('click', () => {
+        $('f-tags').value = readTags().concat(t).join(', ');
+        showTagSuggestions();
+        markDirty();
+      });
+      box.appendChild(b);
     });
   }
 
-  function setTags(list) {
-    tags = ['farmland'];   // always Farmland, whatever the post had before
-    showTags();
-  }
-
-  document.querySelectorAll('#tag-buttons button').forEach((b) => {
-    b.addEventListener('click', () => {
-      const k = b.dataset.tag;
-      const i = tags.indexOf(k);
-      if (i >= 0) tags.splice(i, 1); else tags.push(k);
-      showTags();
-      markDirty();
-    });
-  });
+  $('f-tags').addEventListener('input', () => { markDirty(); showTagSuggestions(); });
 
   function fillForm(meta, bodyHtml) {
-    setTags(meta.tags);
+    $('f-tags').value = (meta.tags || []).join(', ');
+    showTagSuggestions();
     $('f-title').value = meta.title || '';
     $('f-date').value = meta.date || todayLocal();
     $('f-author').value = meta.author || localStorage.getItem('blogAuthor') || (user && user.name) || '';
@@ -500,7 +507,7 @@
     if (f.summary.length < 20 || f.summary.length > 300) {
       return toast('The short description needs 20 to 300 characters (now ' + f.summary.length + ').', true);
     }
-    if (!tags.length) return toast('Please choose Farmland.', true);
+    if (readTags().length > 8) return toast('Please use no more than 8 tags.', true);
     if (post.cover && !f.coverAlt) return toast('Please describe the cover photo in a few words.', true);
     if (!f.body || !f.body.replace(/<[^>]*>/g, '').trim() && f.body.indexOf('<img') < 0) return toast('The post is empty.', true);
     if (/src\s*=\s*["']data:/i.test(f.body)) return toast('A photo has not finished uploading. Please wait a moment and try again.', true);
@@ -511,7 +518,7 @@
       await api('save', {
         slug: slug,
         isNew: post.isNew,
-        meta: { title: f.title, date: f.date, author: f.author, summary: f.summary, image: post.cover, imageAlt: f.coverAlt, draft: f.draft, tags: tags.slice() },
+        meta: { title: f.title, date: f.date, author: f.author, summary: f.summary, image: post.cover, imageAlt: f.coverAlt, draft: f.draft, tags: readTags() },
         body: f.body
       });
       post.slug = slug;

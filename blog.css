@@ -34,3 +34,14 @@ a.sjc-chip{
 }
 /* selected chip on the index (filter.js also sets these directly, to be sure) */
 a.sjc-chip.on{background:#006ABC!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+/* Tags: the cloud on the listing and the chips on each post */
+.sjc-cloud { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0 0 1rem; }
+.sjc-cloud button, .sjc-tag {
+  padding: .35rem .8rem; font-family: inherit; font-weight: bold; line-height: 1.2;
+  border: 2px solid #006ABC; border-radius: 999px; background: #fff; color: #006ABC;
+  text-decoration: none; cursor: pointer;
+}
+.sjc-cloud button.on { background: #006ABC; color: #fff; }
+.sjc-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
+.sjc-tag { font-size: .9rem; }

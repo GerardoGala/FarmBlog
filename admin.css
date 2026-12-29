@@ -92,3 +92,6 @@ button:disabled { opacity: .55; }
 
 .owner { margin-top: 2.5rem; font-size: .85rem; color: #5b6673; }
 .owner button { min-height: 40px; font-size: .85rem; }
+
+/* Tag suggestions under the Tags box */
+.tag-suggest { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
