@@ -155,20 +155,6 @@
    "modified": "2026-12-09T06:40:18.489Z"
   },
   {
-   "slug": "2026-10-08-jacob-and-the-goats",
-   "title": "Jacob and the Goats",
-   "author": "Gerardo Gala",
-   "summary": "Jacob playing with the goats.",
-   "date": "2026-10-08",
-   "image": "/FarmBlog/images/1795175498874-1000015872.jpg",
-   "imageAlt": "Jacob and the goats",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-16T00:06:37.504Z"
-  },
-  {
    "slug": "2026-12-17-harvested-banana",
    "title": "Harvested Banana",
    "author": "Lucas Orciga Rebati",
@@ -489,6 +475,20 @@
     "plant"
    ],
    "modified": "2026-12-29T03:10:08.792Z"
+  },
+  {
+   "slug": "2026-10-08-jacob-and-the-goats",
+   "title": "Jacob and the Goats",
+   "author": "Gerardo Gala",
+   "summary": "Jacob playing with the goats.",
+   "date": "2026-10-08",
+   "image": "/FarmBlog/images/1795175498874-1000015872.jpg",
+   "imageAlt": "Jacob and the goats",
+   "draft": false,
+   "tags": [
+    "goats"
+   ],
+   "modified": "2026-12-29T03:10:43.212Z"
   }
  ]
 }
