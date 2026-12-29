@@ -337,20 +337,6 @@
    "modified": "2026-12-22T09:59:46.511Z"
   },
   {
-   "slug": "2026-12-22-jujube-apple",
-   "title": "Jujube Apple",
-   "author": "Lucas Timothy",
-   "summary": "Growing Apple in the Philippines",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797895860292-1000017493.jpg",
-   "imageAlt": "We have tropical apples at the farm",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-23T01:01:07.682Z"
-  },
-  {
    "slug": "2026-12-16-cassava-plant",
    "title": "Cassava Plant",
    "author": "Gerardo Gala",
@@ -489,6 +475,20 @@
     "plant"
    ],
    "modified": "2026-12-29T02:45:34.014Z"
+  },
+  {
+   "slug": "2026-12-22-jujube-apple",
+   "title": "Jujube Apple",
+   "author": "Lucas Timothy",
+   "summary": "Growing Apple in the Philippines",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797895860292-1000017493.jpg",
+   "imageAlt": "We have tropical apples at the farm",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:45:52.226Z"
   }
  ]
 }
