@@ -29,20 +29,6 @@
    "modified": "2026-11-21T23:48:36.497Z"
   },
   {
-   "slug": "2026-11-17-feeding-the-goats-and-ducks",
-   "title": "Feeding The Goats And Ducks",
-   "author": "Lucas Timothy",
-   "summary": "Feeding time on the farm: goats and ducks eating together. See how a simple daily routine keeps our animals healthy and happy",
-   "date": "2026-11-17",
-   "image": "/FarmBlog/images/1795230161656-1000015592.jpg",
-   "imageAlt": "Feeding the Goats And Ducks",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-23T02:35:15.119Z"
-  },
-  {
    "slug": "2026-11-28-harvesting-banana",
    "title": "Harvesting Banana",
    "author": "Lucas Timothy",
@@ -489,6 +475,21 @@
     "plant"
    ],
    "modified": "2026-12-29T04:05:13.330Z"
+  },
+  {
+   "slug": "2026-11-17-feeding-the-goats-and-ducks",
+   "title": "Feeding The Goats And Ducks",
+   "author": "Lucas Timothy",
+   "summary": "Feeding time on the farm: goats and ducks eating together. See how a simple daily routine keeps our animals healthy and happy",
+   "date": "2026-11-17",
+   "image": "/FarmBlog/images/1795230161656-1000015592.jpg",
+   "imageAlt": "Feeding the Goats And Ducks",
+   "draft": false,
+   "tags": [
+    "goats",
+    "ducks"
+   ],
+   "modified": "2026-12-29T04:05:42.581Z"
   }
  ]
 }
