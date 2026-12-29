@@ -521,20 +521,6 @@
    "modified": "2026-12-29T05:05:29.349Z"
   },
   {
-   "slug": "2026-12-29-ipil",
-   "title": "Ipil",
-   "author": "Gerardo Gala",
-   "summary": "Test test. Test test",
-   "date": "2026-12-29",
-   "image": "/FarmBlog/images/1798533189640-1000009097.jpg",
-   "imageAlt": "Ipil",
-   "draft": true,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-29T08:34:45.486Z"
-  },
-  {
    "slug": "2026-12-29-guava",
    "title": "Guava",
    "author": "Lucas Timothy",
@@ -547,6 +533,20 @@
     "farmland"
    ],
    "modified": "2026-12-29T08:37:21.891Z"
+  },
+  {
+   "slug": "2026-12-29-ipil",
+   "title": "Ipil",
+   "author": "Lucas Timothy",
+   "summary": "Learn about the Ipil tree, its characteristics, uses, benefits, and importance in nature, farming, and the Philippine environment.",
+   "date": "2026-12-29",
+   "image": "/FarmBlog/images/1798533189640-1000009097.jpg",
+   "imageAlt": "Ipil",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T11:12:38.912Z"
   }
  ]
 }
