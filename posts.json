@@ -519,6 +519,20 @@
     "goats"
    ],
    "modified": "2026-12-29T05:05:29.349Z"
+  },
+  {
+   "slug": "2026-12-29-ipil",
+   "title": "Ipil",
+   "author": "Gerardo Gala",
+   "summary": "Test test. Test test",
+   "date": "2026-12-29",
+   "image": "/FarmBlog/images/1798533189640-1000009097.jpg",
+   "imageAlt": "Ipil",
+   "draft": false,
+   "tags": [
+    "farmland"
+   ],
+   "modified": "2026-12-29T08:34:08.310Z"
   }
  ]
 }
