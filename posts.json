@@ -197,20 +197,6 @@
    "modified": "2026-12-17T09:49:14.322Z"
   },
   {
-   "slug": "2026-12-18-young-starfruit-tree",
-   "title": "Young Starfruit Tree",
-   "author": "Lucas Timothy",
-   "summary": "A young starfruit tree grows in a container, producing fruits that develop along its branches as it matures.",
-   "date": "2026-12-18",
-   "image": "/FarmBlog/images/1797556072337-1000008993.jpg",
-   "imageAlt": "Young Starfruit Tree",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-18T01:15:55.471Z"
-  },
-  {
    "slug": "2026-12-18-avocado-tree",
    "title": "Avocado Tree",
    "author": "Lucas Timothy",
@@ -489,6 +475,20 @@
     "ducks"
    ],
    "modified": "2026-12-29T02:51:51.839Z"
+  },
+  {
+   "slug": "2026-12-18-young-starfruit-tree",
+   "title": "Young Starfruit Tree",
+   "author": "Lucas Timothy",
+   "summary": "A young starfruit tree grows in a container, producing fruits that develop along its branches as it matures.",
+   "date": "2026-12-18",
+   "image": "/FarmBlog/images/1797556072337-1000008993.jpg",
+   "imageAlt": "Young Starfruit Tree",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:52:28.461Z"
   }
  ]
 }
