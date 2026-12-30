@@ -521,20 +521,6 @@
    "modified": "2026-12-29T05:05:29.349Z"
   },
   {
-   "slug": "2026-12-29-guava",
-   "title": "Guava",
-   "author": "Lucas Timothy",
-   "summary": "Test. Test. Test. Test",
-   "date": "2026-12-29",
-   "image": "/FarmBlog/images/1798533430267-1000009100.jpg",
-   "imageAlt": "Guava",
-   "draft": true,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-29T08:37:21.891Z"
-  },
-  {
    "slug": "2026-12-29-ipil",
    "title": "Ipil",
    "author": "Lucas Timothy",
@@ -561,6 +547,20 @@
     "plant"
    ],
    "modified": "2026-12-30T00:21:34.264Z"
+  },
+  {
+   "slug": "2026-12-29-guava",
+   "title": "Guava",
+   "author": "Lucas Timothy",
+   "summary": "A young guava tree growing on the farm, with helpful information about its growth, proper care, fruit production, and harvesting.",
+   "date": "2026-12-29",
+   "image": "/FarmBlog/images/1798533430267-1000009100.jpg",
+   "imageAlt": "Guava",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-30T00:26:12.233Z"
   }
  ]
 }
