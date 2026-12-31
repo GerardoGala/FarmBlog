@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jacob's Coconut Farm Map Admin</title>
+<!-- No AdSense snippet here on purpose: this is a private editing page -->
+<link rel="stylesheet" href="../admin.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="map.css">
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script defer src="common.js"></script>
+<script defer src="map-admin.js"></script>
+</head>
+<body>
+<header class="bar">
+  <strong>Farm Map Admin</strong>
+  <span class="grow"></span>
+  <a href="./" style="color:#fff">View map</a>
+</header>
+<main>
+  <div id="fm-signin">
+    <h1>Sign in</h1>
+    <p>Use your Google account to edit the farm map.</p>
+    <div id="fm-gsi"></div>
+  </div>
+  <p id="fm-status" role="status" aria-live="polite"></p>
+  <section id="fm-editor" hidden>
+    <div class="fm-bar">
+      <button type="button" id="fm-add" class="primary">+ Add point</button>
+      <button type="button" id="fm-line" class="primary">+ Line</button>
+      <button type="button" id="fm-end">End Line</button>
+      <button type="button" id="fm-undo">Undo corner</button>
+      <button type="button" id="fm-del-boundary" class="danger">Delete Boundary</button>
+    </div>
+    <p id="fm-gps">Waiting for GPS…</p>
+    <div id="fm-form" hidden>
+      <label class="fm-pick">Take photo<input id="fm-camera" type="file" accept="image/*" capture="environment"></label>
+      <label class="fm-pick">Choose from phone<input id="fm-gallery" type="file" accept="image/*"></label>
+      <img id="fm-preview" alt="Chosen photo" hidden>
+      <label>Name of the plant
+        <input id="fm-name" type="text" maxlength="60" autocomplete="off">
+      </label>
+      <button type="button" id="fm-save" class="primary">Save</button>
+      <button type="button" id="fm-cancel">Cancel</button>
+    </div>
+    <div id="fm-map"></div>
+  </section>
+</main>
+</body>
+</html>

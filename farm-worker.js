@@ -10,6 +10,7 @@
       index.html          the blog listing and post count
       sitemap.xml         the sitemap
       posts.json          the list of posts (used by the editor)
+  - Saves the farm boundary and plants (map/admin.html) into map/map.json.
   - Writes only into the FarmBlog repository.
 
   ONE PLACE TO CHANGE THE ADDRESS
@@ -43,6 +44,9 @@ const POSTS_DIR = 'posts';
 const MANIFEST = 'posts.json';
 const TEMPLATE = 'template.html';
 const INDEX_PATH = 'index.html';
+const MAP_PATH = 'map/map.json';
+const MAX_FEATURES = 2000;
+const MAX_CORNERS = 300;
 const SITEMAP_PATH = 'sitemap.xml';
 const INDEX_DESCRIPTION = "Stories, tips and news from Jacob's Coconut Farm.";
 const IMAGE_RE = new RegExp('^' + BASE + '/images/[A-Za-z0-9._-]{1,120}$');
@@ -261,6 +265,63 @@ async function loadTemplate(env, repo) {
   return tpl;
 }
 
+/* ---------- the farm map ---------- */
+
+async function loadMap(env, repo) {
+  const text = await readFile(env, repo, MAP_PATH);
+  if (!text) return [];
+  try {
+    const m = JSON.parse(text);
+    if (!m || !Array.isArray(m.features)) throw new Error('bad');
+    return m.features;
+  } catch (e) {
+    throw new Fail(500, MAP_PATH + ' could not be read. Please ask the site owner to check it.');
+  }
+}
+
+// one item per line, so the file is easy to read
+const mapText = (features) => '{"type":"FeatureCollection","features":[\n' +
+  features.map((f) => JSON.stringify(f)).join(',\n') + '\n]}\n';
+
+const isSpot = (c) => Array.isArray(c) && c.length === 2 && c.every((n) => Number.isFinite(n)) &&
+  Math.abs(c[0]) <= 180 && Math.abs(c[1]) <= 90;
+
+// a plant is a Point [lng, lat] with a photo; the boundary is one closed Polygon
+function checkFeature(f) {
+  const name = f && typeof f.name === 'string' ? f.name.replace(/\s+/g, ' ').trim() : '';
+  if (!name || name.length > 60) throw new Fail(400, 'The name needs 1 to 60 characters.');
+  const c = f.coordinates;
+  const properties = { name: name };
+  if (f.type === 'Point') {
+    if (!isSpot(c)) throw new Fail(400, 'That position is not valid.');
+    if (typeof f.photo !== 'string' || !IMAGE_RE.test(f.photo)) throw new Fail(400, 'The photo is not valid.');
+    properties.photo = f.photo;
+  } else {
+    const ring = f.type === 'Polygon' && Array.isArray(c) && c.length === 1 ? c[0] : null;
+    if (!Array.isArray(ring) || ring.length < 4 || ring.length > MAX_CORNERS || !ring.every(isSpot) ||
+        String(ring[0]) !== String(ring[ring.length - 1])) throw new Fail(400, 'The boundary needs at least 3 corners.');
+  }
+  return { type: 'Feature', id: crypto.randomUUID(), properties: properties, geometry: { type: f.type, coordinates: c } };
+}
+
+// returns the new list, and a few words for the GitHub history
+function changeMap(old, action, body) {
+  if (action === 'mapAdd') {
+    const added = checkFeature(body.feature);
+    if (old.length >= MAX_FEATURES) throw new Fail(400, 'The map is full.');
+    if (added.geometry.type === 'Polygon' && old.some((f) => f.geometry.type === 'Polygon')) {
+      throw new Fail(409, 'There is already a boundary. Delete it first.');
+    }
+    return { features: old.concat(added), what: 'add ' + added.properties.name };
+  }
+  const item = old.find((f) => f.id === body.id);
+  if (!item) throw new Fail(404, 'That item was already deleted. Reload the page.');
+  if (action === 'mapDelete') return { features: old.filter((f) => f !== item), what: 'delete ' + item.properties.name };
+  if (item.geometry.type !== 'Point' || !isSpot(body.coordinates)) throw new Fail(400, 'That position is not valid.');
+  const moved = Object.assign({}, item, { geometry: { type: 'Point', coordinates: body.coordinates } });
+  return { features: old.map((f) => (f === item ? moved : f)), what: 'move ' + item.properties.name };
+}
+
 /* ---------- posts, order, neighbours ---------- */
 
 const postPath = (slug) => POSTS_DIR + '/' + slug + '.html';
@@ -356,6 +417,7 @@ function renderIndex(tpl, posts) {
   }).join('');
   const main = '<main class="post"><article class="content"><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper">' +
     '<h1>Blog <sup id="sjc-count">(' + list.length + ')</sup></h1></div></header></div><div class="entry-wrapper content__entry">' + CSS_LINK +
+    '<p><a href="' + BASE + '/map/">View the farm map</a></p>' +
     (items ? '<ul class="sjc-list">' + items + '</ul>' : '') +
     '<p id="sjc-empty"' + (items ? ' style="display:none"' : '') + '>No posts here yet. Please check back soon.</p>' +
     '<script defer src="' + BASE + '/tags.js"></script>' +
@@ -373,7 +435,8 @@ function renderIndex(tpl, posts) {
 function renderSitemap(posts) {
   const list = ordered(posts).reverse();
   const newest = list.length ? list.map((p) => (p.modified || '').slice(0, 10) || p.date).sort().pop() : '';
-  const urls = ['<url><loc>' + SITE + BASE + '/</loc>' + (newest ? '<lastmod>' + newest + '</lastmod>' : '') + '</url>']
+  const urls = ['<url><loc>' + SITE + BASE + '/</loc>' + (newest ? '<lastmod>' + newest + '</lastmod>' : '') + '</url>',
+    '<url><loc>' + SITE + BASE + '/map/</loc></url>']
     .concat(list.map((p) => '<url><loc>' + esc(pageUrl(p.slug)) + '</loc><lastmod>' +
       ((p.modified || '').slice(0, 10) || p.date) + '</lastmod></url>'));
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -455,6 +518,21 @@ export default {
       if (who.error === 'forbidden') return send(403, { error: 'This Google account is not on the approved list.' });
 
       const action = body.action;
+
+      if (action === 'mapGet') {
+        const repo = await openRepo(env);
+        return send(200, { features: await loadMap(env, repo) });
+      }
+
+      if (action === 'mapAdd' || action === 'mapDelete' || action === 'mapMove') {
+        let result = null;
+        await withRepo(env, async (repo) => {
+          result = changeMap(await loadMap(env, repo), action, body);
+          await commitChanges(env, repo, [{ path: MAP_PATH, content: mapText(result.features) }],
+            'Farm map: ' + result.what + ' (by ' + who.email + ')');
+        });
+        return send(200, { features: result.features });
+      }
 
       if (action === 'list') {
         const repo = await openRepo(env);
