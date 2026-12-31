@@ -8,5 +8,6 @@
 {"type":"Feature","id":"a35fdf2d-969c-41cf-b4a7-d0356317b884","properties":{"name":"Guava","photo":"/FarmBlog/images/1798704004257-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331158,13.7175082]}},
 {"type":"Feature","id":"41be4934-abef-4540-b743-a503b67ca5e0","properties":{"name":"Guava","photo":"/FarmBlog/images/1798704091297-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332107,13.717541]}},
 {"type":"Feature","id":"b94e5156-a472-4130-afd5-d6c4b97dcdd4","properties":{"name":"Star fruit","photo":"/FarmBlog/images/1798707964460-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332093,13.7182549]}},
-{"type":"Feature","id":"db1d0f31-9237-4909-bacf-63bd92a64d32","properties":{"name":"Aratelis","photo":"/FarmBlog/images/1798708031510-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332983,13.7182597]}}
+{"type":"Feature","id":"db1d0f31-9237-4909-bacf-63bd92a64d32","properties":{"name":"Aratelis","photo":"/FarmBlog/images/1798708031510-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332983,13.7182597]}},
+{"type":"Feature","id":"aebddfd7-29fe-4508-85b5-d6fa147a574b","properties":{"name":"Pomegranate","photo":"/FarmBlog/images/1798708636146-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4330558,13.7186137]}}
 ]}
