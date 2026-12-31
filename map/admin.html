@@ -11,8 +11,8 @@
 <link rel="stylesheet" href="map.css">
 <script src="https://accounts.google.com/gsi/client" async defer></script>
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script defer src="common.js"></script>
-<script defer src="map-admin.js"></script>
+<script defer src="common.js?v=2"></script>
+<script defer src="map-admin.js?v=2"></script>
 </head>
 <body>
 <header class="bar">
@@ -30,10 +30,11 @@
   <section id="fm-editor" hidden>
     <div class="fm-bar">
       <button type="button" id="fm-add" class="primary">+ Add point</button>
-      <button type="button" id="fm-line" class="primary">+ Line</button>
-      <button type="button" id="fm-end">End Line</button>
-      <button type="button" id="fm-undo">Undo corner</button>
-      <button type="button" id="fm-del-boundary" class="danger">Delete Boundary</button>
+      <button type="button" id="fm-shape" class="primary">Add Shape</button>
+      <button type="button" id="fm-corner" class="primary" aria-label="Add corner" style="min-width:72px;font-size:1.5rem" hidden>+</button>
+      <button type="button" id="fm-complete" hidden>Complete Shape</button>
+      <button type="button" id="fm-undo" hidden>Undo</button>
+      <button type="button" id="fm-stop" class="danger" hidden>Cancel Shape</button>
     </div>
     <p id="fm-gps">Waiting for GPS…</p>
     <div id="fm-form" hidden>

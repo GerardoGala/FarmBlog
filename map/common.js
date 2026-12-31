@@ -35,21 +35,40 @@ window.FarmMap = function () {
     return box;
   }
 
-  // onPlant(feature, latlng) is called when a plant is tapped
-  function draw(features, onPlant) {
+  const SHAPE = { color: '#ffd60a', weight: 4, fillOpacity: 0.05 };
+  const PICKED = { color: '#00e5ff', weight: 7, fillOpacity: 0.3 };
+
+  // square degrees, only used to compare shapes with each other
+  function size(ring) {
+    let a = 0;
+    for (let i = 1; i < ring.length; i++) a += ring[i - 1][0] * ring[i][1] - ring[i][0] * ring[i - 1][1];
+    return Math.abs(a / 2);
+  }
+
+  // onPlant and onShape are called with (feature, latlng, layer) when one is tapped
+  function draw(features, onPlant, onShape) {
     saved.clearLayers();
-    features.forEach((f) => {
-      const g = f.geometry;
-      if (g.type === 'Polygon') {
-        L.polygon(g.coordinates[0].map(toLatLng),
-          { color: '#ffd60a', weight: 4, fillOpacity: 0.05, interactive: false }).addTo(saved);
-      } else if (g.type === 'Point') {
-        L.circleMarker(toLatLng(g.coordinates),
-          { bubblingMouseEvents: false, radius: 10, color: '#fff', weight: 2, fillColor: '#d62828', fillOpacity: 1 })
-          .on('click', () => onPlant(f, L.latLng(toLatLng(g.coordinates))))
-          .addTo(saved);
-      }
+    // big shapes first, so a small one inside (a Bahay Kubo) stays on top and can be tapped
+    features.filter((f) => f.geometry.type === 'Polygon')
+      .sort((a, b) => size(b.geometry.coordinates[0]) - size(a.geometry.coordinates[0]))
+      .forEach((f) => {
+        const layer = L.polygon(f.geometry.coordinates[0].map(toLatLng),
+          Object.assign({ bubblingMouseEvents: false }, SHAPE));
+        layer.on('click', (e) => onShape(f, e.latlng, layer)).addTo(saved);
+      });
+    features.filter((f) => f.geometry.type === 'Point').forEach((f) => {
+      const at = toLatLng(f.geometry.coordinates);
+      L.circleMarker(at, { bubblingMouseEvents: false, radius: 10, color: '#fff', weight: 2, fillColor: '#d62828', fillOpacity: 1 })
+        .on('click', () => onPlant(f, L.latLng(at)))
+        .addTo(saved);
     });
+  }
+
+  // highlight a shape for as long as its popup is open
+  function pickShape(layer, latlng, content) {
+    const popup = showPopup(latlng, content);
+    layer.setStyle(PICKED);
+    popup.on('remove', () => layer.setStyle(SHAPE));
   }
 
   function fitAll(features) {
@@ -64,5 +83,5 @@ window.FarmMap = function () {
 
   const showPopup = (latlng, content) => L.popup({ minWidth: 200 }).setLatLng(latlng).setContent(content).openOn(map);
 
-  return { map: map, draw: draw, fitAll: fitAll, popup: popup, showPopup: showPopup, previews: previews, toLatLng: toLatLng };
+  return { map: map, draw: draw, fitAll: fitAll, popup: popup, showPopup: showPopup, pickShape: pickShape, previews: previews, toLatLng: toLatLng };
 };

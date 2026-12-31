@@ -1,4 +1,4 @@
-/* Map editor: walk the farm, record the boundary and the plants with the phone's GPS. */
+/* Map editor: walk the farm, record shapes and plants with the phone's GPS. */
 (function () {
   'use strict';
 
@@ -8,7 +8,7 @@
 
   const GPS_SECONDS = 5;          // readings are averaged over this time
   const GPS_WEAK = 15;            // metres: ask before using a position worse than this
-  const DRAFT = 'farmBoundaryDraft';
+  const DRAFT = 'farmShapeDraft';
 
   const $ = (id) => document.getElementById(id);
   const fm = window.FarmMap();
@@ -17,7 +17,7 @@
   let idToken = null;
   let waitingForSignIn = null;
   let features = [];
-  let corners = loadDraft();      // [[lng, lat], ...] of the boundary being walked
+  let corners = loadDraft();      // [[lng, lat], ...] of the shape being walked; the first is the start
   let busy = false;
   let movingId = null;
   let pendingSpot = null;         // position of the plant being added
@@ -29,31 +29,31 @@
 
   /* ---------- screen state ---------- */
 
-  const boundary = () => features.find((f) => f.geometry.type === 'Polygon');
+  const drawingShape = () => corners.length > 0;
 
   function buttons() {
-    const has = !!boundary();
-    $('fm-line').disabled = busy || has;
-    $('fm-end').disabled = busy || has || corners.length < 3;
-    $('fm-undo').disabled = busy || has || !corners.length;
-    $('fm-del-boundary').disabled = busy || !has;
+    const on = drawingShape();
+    $('fm-shape').hidden = on;
+    ['fm-corner', 'fm-complete', 'fm-undo', 'fm-stop'].forEach((id) => { $(id).hidden = !on; });
+    $('fm-shape').disabled = $('fm-corner').disabled = $('fm-undo').disabled = $('fm-stop').disabled = busy;
+    $('fm-complete').disabled = busy || corners.length < 3;
     $('fm-add').disabled = busy;
   }
 
   function setBusy(v) { busy = v; buttons(); }
 
   function refresh() {
-    fm.draw(features, onPlant);
+    fm.draw(features, onPlant, onShape);
     drawing.clearLayers();
-    if (!boundary()) {
-      const ll = corners.map(fm.toLatLng);
-      if (ll.length > 1) L.polyline(ll, { color: '#00e5ff', weight: 4, interactive: false }).addTo(drawing);
-      ll.forEach((p) => L.circleMarker(p, { radius: 6, color: '#00e5ff', fillOpacity: 1, interactive: false }).addTo(drawing));
-    }
+    const ll = corners.map(fm.toLatLng);
+    if (ll.length > 1) L.polyline(ll, { color: '#00e5ff', weight: 4, interactive: false }).addTo(drawing);
+    ll.forEach((p, i) => L.circleMarker(p, {       // the green dot is the starting point
+      radius: i ? 6 : 9, color: i ? '#00e5ff' : '#fff', fillColor: i ? '#00e5ff' : '#2a9d3f', fillOpacity: 1, interactive: false
+    }).addTo(drawing));
     buttons();
   }
 
-  // the unfinished boundary stays on this phone, so a reload or a locked screen loses nothing
+  // the unfinished shape stays on this phone, so a reload or a locked screen loses nothing
   function loadDraft() {
     try { return JSON.parse(localStorage.getItem(DRAFT)) || []; } catch (e) { return []; }
   }
@@ -146,49 +146,70 @@
     }
   }
 
-  /* ---------- the boundary ---------- */
+  /* ---------- shapes ---------- */
 
-  $('fm-line').addEventListener('click', async () => {
+  async function addCorner() {
     setBusy(true);
     const spot = await getSpot();
     if (spot) {
-      if (corners.length && metres(corners[corners.length - 1], spot.c) < 2) {
+      if (corners.length && metres(corners[corners.length - 1], spot.c) < 1) {
         say('You are still at the last corner. Walk to the next one.');
       } else {
         corners.push(spot.c);
         saveDraft();
-        say('Corner ' + corners.length + ' added.');
+        say(corners.length === 1 ? 'Starting point saved. Walk on and tap +.' : 'Corner ' + corners.length + ' added.');
       }
     }
     setBusy(false);
     refresh();
-  });
+  }
+
+  $('fm-shape').addEventListener('click', addCorner);
+  $('fm-corner').addEventListener('click', addCorner);
 
   $('fm-undo').addEventListener('click', () => {
     corners.pop();
     saveDraft();
-    say('Last corner removed. ' + corners.length + ' left.');
+    say(corners.length ? 'Last corner removed. ' + corners.length + ' left.' : 'Shape cancelled.');
     refresh();
   });
 
-  $('fm-end').addEventListener('click', async () => {
+  $('fm-stop').addEventListener('click', () => {
+    if (!confirm('Cancel this shape? Its corners will be lost.')) return;
+    corners = [];
+    saveDraft();
+    say('Shape cancelled.');
+    refresh();
+  });
+
+  $('fm-complete').addEventListener('click', async () => {
     const ring = corners.slice();
-    // if the starting stone was recorded a second time, do not count it twice
-    if (ring.length > 3 && metres(ring[0], ring[ring.length - 1]) < 5) ring.pop();
-    if (!confirm('Finish the boundary with ' + ring.length + ' corners?')) return;
-    ring.push(ring[0]);
-    if (await change('mapAdd', { feature: { name: 'Boundary', type: 'Polygon', coordinates: [ring] } })) {
+    // if + was also tapped back at the start, do not count that spot twice
+    if (ring.length > 3 && metres(ring[0], ring[ring.length - 1]) < 1.5) ring.pop();
+    const name = (prompt('Name of this shape (for example: Horse track):') || '').trim().slice(0, 60);
+    if (!name) { say('Not saved yet. Tap “Complete Shape” and type a name.'); return; }
+    ring.push(ring[0]);                        // the line back to the starting point
+    if (await change('mapAdd', { feature: { name: name, type: 'Polygon', coordinates: [ring] } })) {
       corners = [];
       saveDraft();
       refresh();
-      map.fitBounds(ring.map(fm.toLatLng));
     }
   });
 
-  $('fm-del-boundary').addEventListener('click', () => {
-    const b = boundary();
-    if (b && confirm('Delete the whole boundary? You would have to walk it again.')) change('mapDelete', { id: b.id });
-  });
+  function onShape(f, at, layer) {
+    if (movingId) return moveTo(at);
+    const box = fm.popup(f);
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = 'Delete';
+    b.addEventListener('click', () => {
+      if (!confirm('Delete the shape "' + f.properties.name + '"?')) return;
+      map.closePopup();
+      change('mapDelete', { id: f.id });
+    });
+    box.appendChild(b);
+    fm.pickShape(layer, at, box);
+  }
 
   /* ---------- plants ---------- */
 
@@ -292,13 +313,15 @@
     fm.showPopup(at, box);
   }
 
-  map.on('click', (e) => {
-    if (!movingId || busy) return;
+  function moveTo(latlng) {
+    if (busy) return;
     const id = movingId;
     movingId = null;
-    const p = e.latlng.wrap();
+    const p = latlng.wrap();
     change('mapMove', { id: id, coordinates: [Number(p.lng.toFixed(7)), Number(p.lat.toFixed(7))] });
-  });
+  }
+
+  map.on('click', (e) => { if (movingId) moveTo(e.latlng); });
 
   /* ---------- Google sign-in ---------- */
 
