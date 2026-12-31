@@ -1,90 +1,6 @@
 {
  "posts": [
   {
-   "slug": "2026-08-14-tilapia-farming",
-   "title": "Tilapia Farming",
-   "author": "Lucas Timothy",
-   "summary": "Learn how to start small-scale tilapia farming: pond setup, stocking, feeding, and water care, with practical tips from a backyard pond.",
-   "date": "2026-08-14",
-   "image": "/FarmBlog/images/1795224751619-1000014624.jpg",
-   "imageAlt": "Tilapia Farming",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-21T01:37:55.710Z"
-  },
-  {
-   "slug": "2026-01-22-selecta-nursing-magnolia",
-   "title": "Selecta Nursing Magnolia",
-   "author": "Lucas Timothy",
-   "summary": "Nursing their baby is second nature to animals. Selecta cares for her baby every day by letting it nurse. Mothers in the animal world do this naturally, without being taught.",
-   "date": "2026-01-22",
-   "image": "/FarmBlog/images/1795226782286-1000006572.jpg",
-   "imageAlt": "Selecta Nursing Magnolia",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-21T03:57:32.057Z"
-  },
-  {
-   "slug": "2026-11-21-growing",
-   "title": "Growing Mulberry",
-   "author": "Lucas Timothy",
-   "summary": "Learn about the mulberry plant: its sweet berries, how to know when they are ripe, and the many ways to use the fruit and leaves.",
-   "date": "2026-08-27",
-   "image": "/FarmBlog/images/1795248862532-1000014768.jpg",
-   "imageAlt": "Growing Mulberry",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-21T08:32:54.442Z"
-  },
-  {
-   "slug": "2025-12-13-horseback-riding-at-the-coconut-farm",
-   "title": "Horseback Riding at the Coconut Farm",
-   "author": "Lucas Timothy",
-   "summary": "Horseback riding at the farm is a nice form of relaxation. The rhythm of the walk helps slow your thoughts.",
-   "date": "2025-12-13",
-   "image": "/FarmBlog/images/1795299450363-1000006341.jpg",
-   "imageAlt": "Teacher Divine and David Riding Oreo and Selecta",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-21T23:48:36.497Z"
-  },
-  {
-   "slug": "2026-11-17-feeding-the-goats-and-ducks",
-   "title": "Feeding The Goats And Ducks",
-   "author": "Lucas Timothy",
-   "summary": "Feeding time on the farm: goats and ducks eating together. See how a simple daily routine keeps our animals healthy and happy",
-   "date": "2026-11-17",
-   "image": "/FarmBlog/images/1795230161656-1000015592.jpg",
-   "imageAlt": "Feeding the Goats And Ducks",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-23T02:35:15.119Z"
-  },
-  {
-   "slug": "2026-11-26-my-first-guava-fruit",
-   "title": "My First Guava Fruit",
-   "author": "Lucas Timothy",
-   "summary": "Celebrating the first guava harvest from the farmland—freshly picked, sliced open, and enjoyed the classic way with a pinch of coarse salt.",
-   "date": "2026-11-26",
-   "image": "/FarmBlog/images/1795769497983-1000016685.jpg",
-   "imageAlt": "My First Guava Fruit",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-11-27T09:09:41.385Z"
-  },
-  {
    "slug": "2026-11-28-harvesting-banana",
    "title": "Harvesting Banana",
    "author": "Lucas Timothy",
@@ -155,20 +71,6 @@
    "modified": "2026-12-09T06:40:18.489Z"
   },
   {
-   "slug": "2026-10-08-jacob-and-the-goats",
-   "title": "Jacob and the Goats",
-   "author": "Gerardo Gala",
-   "summary": "Jacob playing with the goats.",
-   "date": "2026-10-08",
-   "image": "/FarmBlog/images/1795175498874-1000015872.jpg",
-   "imageAlt": "Jacob and the goats",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-16T00:06:37.504Z"
-  },
-  {
    "slug": "2026-12-17-harvested-banana",
    "title": "Harvested Banana",
    "author": "Lucas Orciga Rebati",
@@ -195,76 +97,6 @@
     "farmland"
    ],
    "modified": "2026-12-17T09:49:14.322Z"
-  },
-  {
-   "slug": "2026-12-18-young-starfruit-tree",
-   "title": "Young Starfruit Tree",
-   "author": "Lucas Timothy",
-   "summary": "A young starfruit tree grows in a container, producing fruits that develop along its branches as it matures.",
-   "date": "2026-12-18",
-   "image": "/FarmBlog/images/1797556072337-1000008993.jpg",
-   "imageAlt": "Young Starfruit Tree",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-18T01:15:55.471Z"
-  },
-  {
-   "slug": "2026-12-20-tilapia-theif",
-   "title": "Tilapia Theif",
-   "author": "Lucas Timothy",
-   "summary": "Our tilapia have been stolen for the third time. Learn about the effects of fish theft and ways to protect our fish pond.",
-   "date": "2026-12-20",
-   "image": "/FarmBlog/images/1797741688792-863.jpg",
-   "imageAlt": "Green Tilapia Pond",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-20T04:48:28.669Z"
-  },
-  {
-   "slug": "2026-12-20-ducks-and-avian-flu",
-   "title": "Ducks and Avian Flu",
-   "author": "Lucas Timothy",
-   "summary": "Learn how avian flu affects ducks, how it spreads, and how proper care can help protect them from the disease.",
-   "date": "2026-12-20",
-   "image": "",
-   "imageAlt": "",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-21T00:52:19.811Z"
-  },
-  {
-   "slug": "2026-12-21-jacob-the-ambidextrous-carpenter",
-   "title": "Jacob the Ambidextrous Carpenter",
-   "author": "Lucas Timothy",
-   "summary": "Jacob is an ambidextrous carpenter who can use both hands. Learn about his skills, challenges, and the importance of carpentry safety.",
-   "date": "2026-12-21",
-   "image": "/FarmBlog/images/1797814379394-1000017415.jpg",
-   "imageAlt": "Hammering nail",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-21T05:48:22.880Z"
-  },
-  {
-   "slug": "2026-12-21-banana-fruit",
-   "title": "Banana Fruit Harvest",
-   "author": "Lucas Timothy",
-   "summary": "Bananas grow in bunches on tropical plants and provide nutritious fruits that are commonly eaten around the world.",
-   "date": "2026-12-21",
-   "image": "/FarmBlog/images/1797829973387-1000017478.jpg",
-   "imageAlt": "Banana Fruit: Growing and Caring for Banana Plants",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-21T05:59:57.638Z"
   },
   {
    "slug": "2026-12-18-avocado-tree",
@@ -309,132 +141,6 @@
    "modified": "2026-12-21T06:05:05.039Z"
   },
   {
-   "slug": "2026-12-18-growing-cacao-plant",
-   "title": "Growing Cacao Plant",
-   "author": "Lucas Timothy",
-   "summary": "A young cacao tree growing in an open area, developing new leaves as it continues to grow and mature.",
-   "date": "2026-12-18",
-   "image": "/FarmBlog/images/1797556653394-1000008995.jpg",
-   "imageAlt": "Growing Cacao Plant",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-21T06:11:12.318Z"
-  },
-  {
-   "slug": "2026-12-22-ube-near-the-house",
-   "title": "Ube near the house",
-   "author": "Lucas Timothy",
-   "summary": "Our ube plant is growing near the house, climbing along a tree and developing healthy green leaves as it continues to grow.",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797894557998-1000017492.jpg",
-   "imageAlt": "This Ube or purple yam is climbing on one of our tees",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-21T23:31:44.806Z"
-  },
-  {
-   "slug": "2026-12-22-aratelis-growing-season",
-   "title": "Aratelis Fruiting Season",
-   "author": "Lucas Timothy",
-   "summary": "Aratiles is a small, sweet red fruit that grows on trees and is commonly enjoyed during its fruiting season in the Philippines.",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797897183910-1000017501.jpg",
-   "imageAlt": "Aratelis",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-22T09:56:07.370Z"
-  },
-  {
-   "slug": "2026-12-22-yero-delivery",
-   "title": "Yero Delivery",
-   "author": "Lucas Timothy",
-   "summary": "Yero sheets and construction materials were delivered to the farm for the installation of a fence to help secure the farm area.",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797927345667-1000017515.jpg",
-   "imageAlt": "Yero Delivery",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-22T09:58:51.672Z"
-  },
-  {
-   "slug": "2026-12-22-mosquitoes",
-   "title": "Mosquitoes",
-   "author": "Lucas Timothy",
-   "summary": "Mosquitoes and their life cycle and how to eliminate them.",
-   "date": "2026-12-22",
-   "image": "",
-   "imageAlt": "",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-22T09:59:26.087Z"
-  },
-  {
-   "slug": "2026-12-21-harvesting-tilapia",
-   "title": "Harvesting Tilapia",
-   "author": "Lucas Timothy",
-   "summary": "Tilapia are harvested from the pond and collected in a bucket as part of the farm's fish production process.",
-   "date": "2026-12-21",
-   "image": "/FarmBlog/images/1797825851536-1000017460.jpg",
-   "imageAlt": "Harvesting Tilapia Fish",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-22T09:59:46.511Z"
-  },
-  {
-   "slug": "2026-12-22-kamote",
-   "title": "Kamote",
-   "author": "Lucas Timothy",
-   "summary": "Kamote plants are growing near the house, spreading their green vines and leaves across the ground as they continue to develop.",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797894253875-1000017486.jpg",
-   "imageAlt": "Kamote Plant",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-22T10:02:07.653Z"
-  },
-  {
-   "slug": "2026-12-22-blooming-pink-flower",
-   "title": "Blooming Gumamela Flower",
-   "author": "Lucas Timothy",
-   "summary": "Pink gumamela flowers are blooming in the garden, adding color to the surroundings with their bright petals and green leaves.",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797927467933-1000017511.jpg",
-   "imageAlt": "Blooming Gumamela Flower",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-22T10:07:00.564Z"
-  },
-  {
-   "slug": "2026-12-22-jujube-apple",
-   "title": "Jujube Apple",
-   "author": "Lucas Timothy",
-   "summary": "Growing Apple in the Philippines",
-   "date": "2026-12-22",
-   "image": "/FarmBlog/images/1797895860292-1000017493.jpg",
-   "imageAlt": "We have tropical apples at the farm",
-   "draft": false,
-   "tags": [
-    "farmland"
-   ],
-   "modified": "2026-12-23T01:01:07.682Z"
-  },
-  {
    "slug": "2026-12-16-cassava-plant",
    "title": "Cassava Plant",
    "author": "Gerardo Gala",
@@ -449,6 +155,118 @@
    "modified": "2026-12-23T06:00:33.949Z"
   },
   {
+   "slug": "2026-12-26-thriving-sili-plant",
+   "title": "Thriving Sili Plant",
+   "author": "Lucas Timothy",
+   "summary": "Our six sili plants are growing well at the farm. Learn how to care for chili plants, their benefits, and their uses in everyday cooking.",
+   "date": "2026-12-26",
+   "image": "/FarmBlog/images/1798247920519-942.jpg",
+   "imageAlt": "Sili plant",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:41:40.341Z"
+  },
+  {
+   "slug": "2026-12-22-ube-near-the-house",
+   "title": "Ube near the house",
+   "author": "Lucas Timothy",
+   "summary": "Our ube plant is growing near the house, climbing along a tree and developing healthy green leaves as it continues to grow.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797894557998-1000017492.jpg",
+   "imageAlt": "This Ube or purple yam is climbing on one of our tees",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:42:19.463Z"
+  },
+  {
+   "slug": "2026-12-22-aratelis-growing-season",
+   "title": "Aratelis Fruiting Season",
+   "author": "Lucas Timothy",
+   "summary": "Aratiles is a small, sweet red fruit that grows on trees and is commonly enjoyed during its fruiting season in the Philippines.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797897183910-1000017501.jpg",
+   "imageAlt": "Aratelis",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:42:48.164Z"
+  },
+  {
+   "slug": "2026-12-22-yero-delivery",
+   "title": "Yero Delivery",
+   "author": "Lucas Timothy",
+   "summary": "Yero sheets and construction materials were delivered to the farm for the installation of a fence to help secure the farm area.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797927345667-1000017515.jpg",
+   "imageAlt": "Yero Delivery",
+   "draft": false,
+   "tags": [
+    "construction"
+   ],
+   "modified": "2026-12-29T02:43:12.070Z"
+  },
+  {
+   "slug": "2026-12-22-mosquitoes",
+   "title": "Mosquitoes",
+   "author": "Lucas Timothy",
+   "summary": "Mosquitoes and their life cycle and how to eliminate them.",
+   "date": "2026-12-22",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "tags": [
+    "pest"
+   ],
+   "modified": "2026-12-29T02:44:09.006Z"
+  },
+  {
+   "slug": "2026-12-22-kamote",
+   "title": "Kamote",
+   "author": "Lucas Timothy",
+   "summary": "Kamote plants are growing near the house, spreading their green vines and leaves across the ground as they continue to develop.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797894253875-1000017486.jpg",
+   "imageAlt": "Kamote Plant",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:45:14.917Z"
+  },
+  {
+   "slug": "2026-12-22-blooming-pink-flower",
+   "title": "Blooming Gumamela Flower",
+   "author": "Lucas Timothy",
+   "summary": "Pink gumamela flowers are blooming in the garden, adding color to the surroundings with their bright petals and green leaves.",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797927467933-1000017511.jpg",
+   "imageAlt": "Blooming Gumamela Flower",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:45:34.014Z"
+  },
+  {
+   "slug": "2026-12-22-jujube-apple",
+   "title": "Jujube Apple",
+   "author": "Lucas Timothy",
+   "summary": "Growing Apple in the Philippines",
+   "date": "2026-12-22",
+   "image": "/FarmBlog/images/1797895860292-1000017493.jpg",
+   "imageAlt": "We have tropical apples at the farm",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:45:52.226Z"
+  },
+  {
    "slug": "2026-12-22-mangoes",
    "title": "Mangoes",
    "author": "Lucas Timothy",
@@ -458,9 +276,9 @@
    "imageAlt": "Mango Plant",
    "draft": false,
    "tags": [
-    "farmland"
+    "plant"
    ],
-   "modified": "2026-12-23T06:01:06.206Z"
+   "modified": "2026-12-29T02:48:28.995Z"
   },
   {
    "slug": "2026-12-22-star-apple",
@@ -472,23 +290,291 @@
    "imageAlt": "Star Apple",
    "draft": false,
    "tags": [
-    "farmland"
+    "plant"
    ],
-   "modified": "2026-12-23T06:03:37.828Z"
+   "modified": "2026-12-29T02:48:45.566Z"
   },
   {
-   "slug": "2026-12-26-thriving-sili-plant",
-   "title": "Thriving Sili Plant",
+   "slug": "2026-12-21-jacob-the-ambidextrous-carpenter",
+   "title": "Jacob the Ambidextrous Carpenter",
    "author": "Lucas Timothy",
-   "summary": "Our six sili plants are growing well at the farm. Learn how to care for chili plants, their benefits, and their uses in everyday cooking.",
-   "date": "2026-12-26",
-   "image": "/FarmBlog/images/1798247920519-942.jpg",
-   "imageAlt": "Sili plant",
+   "summary": "Jacob is an ambidextrous carpenter who can use both hands. Learn about his skills, challenges, and the importance of carpentry safety.",
+   "date": "2026-12-21",
+   "image": "/FarmBlog/images/1797814379394-1000017415.jpg",
+   "imageAlt": "Hammering nail",
    "draft": false,
    "tags": [
-    "farmland"
+    "construction"
    ],
-   "modified": "2026-12-26T01:39:39.345Z"
+   "modified": "2026-12-29T02:49:25.238Z"
+  },
+  {
+   "slug": "2026-12-21-banana-fruit",
+   "title": "Banana Fruit Harvest",
+   "author": "Lucas Timothy",
+   "summary": "Bananas grow in bunches on tropical plants and provide nutritious fruits that are commonly eaten around the world.",
+   "date": "2026-12-21",
+   "image": "/FarmBlog/images/1797829973387-1000017478.jpg",
+   "imageAlt": "Banana Fruit: Growing and Caring for Banana Plants",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T02:49:52.943Z"
+  },
+  {
+   "slug": "2026-12-21-harvesting-tilapia",
+   "title": "Harvesting Tilapia",
+   "author": "Lucas Timothy",
+   "summary": "Tilapia are harvested from the pond and collected in a bucket as part of the farm's fish production process.",
+   "date": "2026-12-21",
+   "image": "/FarmBlog/images/1797825851536-1000017460.jpg",
+   "imageAlt": "Harvesting Tilapia Fish",
+   "draft": false,
+   "tags": [
+    "tilapia"
+   ],
+   "modified": "2026-12-29T02:50:33.528Z"
+  },
+  {
+   "slug": "2026-12-20-ducks-and-avian-flu",
+   "title": "Ducks and Avian Flu",
+   "author": "Lucas Timothy",
+   "summary": "Learn how avian flu affects ducks, how it spreads, and how proper care can help protect them from the disease.",
+   "date": "2026-12-20",
+   "image": "",
+   "imageAlt": "",
+   "draft": false,
+   "tags": [
+    "ducks"
+   ],
+   "modified": "2026-12-29T02:51:51.839Z"
+  },
+  {
+   "slug": "2026-12-18-growing-cacao-plant",
+   "title": "Growing Cacao Plant",
+   "author": "Lucas Timothy",
+   "summary": "A young cacao tree growing in an open area, developing new leaves as it continues to grow and mature.",
+   "date": "2026-12-18",
+   "image": "/FarmBlog/images/1797556653394-1000008995.jpg",
+   "imageAlt": "Growing Cacao Plant",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T03:10:08.792Z"
+  },
+  {
+   "slug": "2026-10-08-jacob-and-the-goats",
+   "title": "Jacob and the Goats",
+   "author": "Gerardo Gala",
+   "summary": "Jacob playing with the goats.",
+   "date": "2026-10-08",
+   "image": "/FarmBlog/images/1795175498874-1000015872.jpg",
+   "imageAlt": "Jacob and the goats",
+   "draft": false,
+   "tags": [
+    "goats"
+   ],
+   "modified": "2026-12-29T03:10:43.212Z"
+  },
+  {
+   "slug": "2026-08-14-tilapia-farming",
+   "title": "Tilapia Farming",
+   "author": "Lucas Timothy",
+   "summary": "Learn how to start small-scale tilapia farming: pond setup, stocking, feeding, and water care, with practical tips from a backyard pond.",
+   "date": "2026-08-14",
+   "image": "/FarmBlog/images/1795224751619-1000014624.jpg",
+   "imageAlt": "Tilapia Farming",
+   "draft": false,
+   "tags": [
+    "tilapia"
+   ],
+   "modified": "2026-12-29T03:11:28.435Z"
+  },
+  {
+   "slug": "2026-11-26-my-first-guava-fruit",
+   "title": "My First Guava Fruit",
+   "author": "Lucas Timothy",
+   "summary": "Celebrating the first guava harvest from the farmland—freshly picked, sliced open, and enjoyed the classic way with a pinch of coarse salt.",
+   "date": "2026-11-26",
+   "image": "/FarmBlog/images/1795769497983-1000016685.jpg",
+   "imageAlt": "My First Guava Fruit",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T04:04:43.700Z"
+  },
+  {
+   "slug": "2026-11-21-growing",
+   "title": "Growing Mulberry",
+   "author": "Lucas Timothy",
+   "summary": "Learn about the mulberry plant: its sweet berries, how to know when they are ripe, and the many ways to use the fruit and leaves.",
+   "date": "2026-08-27",
+   "image": "/FarmBlog/images/1795248862532-1000014768.jpg",
+   "imageAlt": "Growing Mulberry",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T04:05:13.330Z"
+  },
+  {
+   "slug": "2026-11-17-feeding-the-goats-and-ducks",
+   "title": "Feeding The Goats And Ducks",
+   "author": "Lucas Timothy",
+   "summary": "Feeding time on the farm: goats and ducks eating together. See how a simple daily routine keeps our animals healthy and happy",
+   "date": "2026-11-17",
+   "image": "/FarmBlog/images/1795230161656-1000015592.jpg",
+   "imageAlt": "Feeding the Goats And Ducks",
+   "draft": false,
+   "tags": [
+    "goats",
+    "ducks"
+   ],
+   "modified": "2026-12-29T04:05:42.581Z"
+  },
+  {
+   "slug": "2026-01-22-selecta-nursing-magnolia",
+   "title": "Selecta Nursing Magnolia",
+   "author": "Lucas Timothy",
+   "summary": "Nursing their baby is second nature to animals. Selecta cares for her baby every day by letting it nurse. Mothers in the animal world do this naturally, without being taught.",
+   "date": "2026-01-22",
+   "image": "/FarmBlog/images/1795226782286-1000006572.jpg",
+   "imageAlt": "Selecta Nursing Magnolia",
+   "draft": false,
+   "tags": [
+    "horse"
+   ],
+   "modified": "2026-12-29T04:06:06.497Z"
+  },
+  {
+   "slug": "2025-12-13-horseback-riding-at-the-coconut-farm",
+   "title": "Horseback Riding at the Coconut Farm",
+   "author": "Lucas Timothy",
+   "summary": "Horseback riding at the farm is a nice form of relaxation. The rhythm of the walk helps slow your thoughts.",
+   "date": "2025-12-13",
+   "image": "/FarmBlog/images/1795299450363-1000006341.jpg",
+   "imageAlt": "Teacher Divine and David Riding Oreo and Selecta",
+   "draft": false,
+   "tags": [
+    "horse"
+   ],
+   "modified": "2026-12-29T04:06:29.741Z"
+  },
+  {
+   "slug": "2026-12-29-overnight-oats",
+   "title": "Overnight Oats",
+   "author": "Lucas Timothy",
+   "summary": "Overnight Oats for healthy breakfast",
+   "date": "2026-12-29",
+   "image": "/FarmBlog/images/1798517127284-1000017720.jpg",
+   "imageAlt": "Overnight Oats",
+   "draft": true,
+   "tags": [
+    "food"
+   ],
+   "modified": "2026-12-29T04:07:23.573Z"
+  },
+  {
+   "slug": "2026-12-20-tilapia-theif",
+   "title": "Tilapia Thief",
+   "author": "Lucas Timothy",
+   "summary": "Our tilapia have been stolen for the third time. Learn about the effects of fish theft and ways to protect our fish pond.",
+   "date": "2026-12-20",
+   "image": "/FarmBlog/images/1797741688792-863.jpg",
+   "imageAlt": "Green Tilapia Pond",
+   "draft": false,
+   "tags": [
+    "tilapia"
+   ],
+   "modified": "2026-12-29T04:10:05.542Z"
+  },
+  {
+   "slug": "2026-12-29-goat-financial",
+   "title": "Goat Financial",
+   "author": "Lucas Timothy",
+   "summary": "List of expenses and income related to goats",
+   "date": "2026-12-29",
+   "image": "",
+   "imageAlt": "",
+   "draft": true,
+   "tags": [
+    "financial",
+    "goats"
+   ],
+   "modified": "2026-12-29T05:05:29.349Z"
+  },
+  {
+   "slug": "2026-12-29-ipil",
+   "title": "Ipil",
+   "author": "Lucas Timothy",
+   "summary": "Learn about the Ipil tree, its characteristics, uses, benefits, and importance in nature, farming, and the Philippine environment.",
+   "date": "2026-12-29",
+   "image": "/FarmBlog/images/1798533189640-1000009097.jpg",
+   "imageAlt": "Ipil",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-29T11:12:38.912Z"
+  },
+  {
+   "slug": "2026-12-29-guava",
+   "title": "Guava",
+   "author": "Lucas Timothy",
+   "summary": "A young guava tree growing on the farm, with helpful information about its growth, proper care, fruit production, and harvesting.",
+   "date": "2026-12-29",
+   "image": "/FarmBlog/images/1798533430267-1000009100.jpg",
+   "imageAlt": "Guava",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-30T00:31:55.045Z"
+  },
+  {
+   "slug": "2026-12-30-hagonoy-plant",
+   "title": "Hagonoy Plant",
+   "author": "Lucas Timothy",
+   "summary": "Learn how to get rid of Hagonoy weed bag and burn white flower heads, dig out woody root crowns after rain, and plant thick grass to stop regrowth.",
+   "date": "2026-12-30",
+   "image": "/FarmBlog/images/1798591167582-1000017726.jpg",
+   "imageAlt": "Hagonoy Plant",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-30T00:47:15.333Z"
+  },
+  {
+   "slug": "2026-12-30-how-to-kill-ants",
+   "title": "How to Kill Ants",
+   "author": "Lucas Timothy",
+   "summary": "Learn how to manage ants around the farm, identify their nests, and use safer methods to protect trees, people, and animals.",
+   "date": "2026-12-30",
+   "image": "/FarmBlog/images/1798590066873-1000009105.jpg",
+   "imageAlt": "Ant holes",
+   "draft": false,
+   "tags": [
+    "pest"
+   ],
+   "modified": "2026-12-30T03:38:13.599Z"
+  },
+  {
+   "slug": "2026-12-18-young-starfruit-tree",
+   "title": "Young Starfruit Tree",
+   "author": "Lucas Timothy",
+   "summary": "A young starfruit tree grows in a container, producing fruits that develop along its branches as it matures.",
+   "date": "2026-12-18",
+   "image": "/FarmBlog/images/1797556072337-1000008993.jpg",
+   "imageAlt": "Young Starfruit Tree",
+   "draft": false,
+   "tags": [
+    "plant"
+   ],
+   "modified": "2026-12-30T05:51:35.735Z"
   }
  ]
 }
