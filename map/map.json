@@ -2,5 +2,6 @@
 {"type":"Feature","id":"5cec4d75-349f-4a88-8ad1-3fd8bf41de9a","properties":{"name":"Guava","photo":"/FarmBlog/images/1798702863275-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4333103,13.717969]}},
 {"type":"Feature","id":"7c745831-d37e-4f24-90ad-d6ce2f40e71f","properties":{"name":"Guava","photo":"/FarmBlog/images/1798702911874-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4333834,13.7179165]}},
 {"type":"Feature","id":"f14d9ba6-43e9-48aa-a7f4-0856ea8ddace","properties":{"name":"Guava","photo":"/FarmBlog/images/1798702980631-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4333213,13.7179755]}},
-{"type":"Feature","id":"f75df16e-0481-44ee-a08a-ef2dcca98db3","properties":{"name":"Guava","photo":"/FarmBlog/images/1798703354121-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332787,13.7179148]}}
+{"type":"Feature","id":"f75df16e-0481-44ee-a08a-ef2dcca98db3","properties":{"name":"Guava","photo":"/FarmBlog/images/1798703354121-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332787,13.7179148]}},
+{"type":"Feature","id":"a3c5f99a-edab-4d63-a3a6-4110a4451532","properties":{"name":"Guava","photo":"/FarmBlog/images/1798703404030-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332826,13.7178968]}}
 ]}
