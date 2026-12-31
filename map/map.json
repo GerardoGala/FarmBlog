@@ -10,5 +10,6 @@
 {"type":"Feature","id":"b94e5156-a472-4130-afd5-d6c4b97dcdd4","properties":{"name":"Star fruit","photo":"/FarmBlog/images/1798707964460-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332093,13.7182549]}},
 {"type":"Feature","id":"db1d0f31-9237-4909-bacf-63bd92a64d32","properties":{"name":"Aratelis","photo":"/FarmBlog/images/1798708031510-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332983,13.7182597]}},
 {"type":"Feature","id":"fd1d0182-482f-4fef-b35a-0bbfac9c6674","properties":{"name":"Sili","photo":"/FarmBlog/images/1798709321892-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4332718,13.7183452]}},
-{"type":"Feature","id":"d2b3e7f2-58d2-4e26-92cd-d5658b7ee654","properties":{"name":"Pomegranate","photo":"/FarmBlog/images/1798709422984-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331715,13.7183577]}}
+{"type":"Feature","id":"d2b3e7f2-58d2-4e26-92cd-d5658b7ee654","properties":{"name":"Pomegranate","photo":"/FarmBlog/images/1798709422984-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331715,13.7183577]}},
+{"type":"Feature","id":"9c8f5783-ea0a-4de8-ae97-9f260a62066f","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709587784-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331759,13.7185211]}}
 ]}
