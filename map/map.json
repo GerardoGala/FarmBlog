@@ -14,5 +14,6 @@
 {"type":"Feature","id":"9c8f5783-ea0a-4de8-ae97-9f260a62066f","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709587784-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331759,13.7185211]}},
 {"type":"Feature","id":"268026f9-57f2-40a9-8c48-f85e94779bf4","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709619593-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331824,13.7184957]}},
 {"type":"Feature","id":"6896c85a-cdbc-4cad-a5f3-18841fa68369","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709664786-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331133,13.7184991]}},
-{"type":"Feature","id":"8e0f9811-be25-48e6-bcaf-c5b7017712b9","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709770145-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331096,13.7184929]}}
+{"type":"Feature","id":"8e0f9811-be25-48e6-bcaf-c5b7017712b9","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709770145-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331096,13.7184929]}},
+{"type":"Feature","id":"94fdc86e-f545-4d7f-b05b-bdc593773374","properties":{"name":"house"},"geometry":{"type":"Polygon","coordinates":[[[121.4332645,13.7183017],[121.4332404,13.7183273],[121.433428,13.7182447],[121.4334185,13.7183224],[121.4332645,13.7183017]]]}}
 ]}
