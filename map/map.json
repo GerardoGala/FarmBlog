@@ -15,5 +15,5 @@
 {"type":"Feature","id":"268026f9-57f2-40a9-8c48-f85e94779bf4","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709619593-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331824,13.7184957]}},
 {"type":"Feature","id":"6896c85a-cdbc-4cad-a5f3-18841fa68369","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709664786-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331133,13.7184991]}},
 {"type":"Feature","id":"8e0f9811-be25-48e6-bcaf-c5b7017712b9","properties":{"name":"Papaya","photo":"/FarmBlog/images/1798709770145-plant.jpg"},"geometry":{"type":"Point","coordinates":[121.4331096,13.7184929]}},
-{"type":"Feature","id":"15625098-b865-40ed-b6e9-b8c2f7fae543","properties":{"name":"House"},"geometry":{"type":"Polygon","coordinates":[[[121.4332917,13.7183265],[121.4333008,13.7181724],[121.4334068,13.7182018],[121.4334257,13.7183249],[121.4332917,13.7183265]]]}}
+{"type":"Feature","id":"15625098-b865-40ed-b6e9-b8c2f7fae543","properties":{"name":"House"},"geometry":{"type":"Polygon","coordinates":[[[121.4332917,13.7183265],[121.4332819,13.7182638],[121.4333189,13.7182592],[121.4333282,13.7183211],[121.4332917,13.7183265]]]}}
 ]}
