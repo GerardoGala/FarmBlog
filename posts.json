@@ -575,6 +575,20 @@
     "plant"
    ],
    "modified": "2026-12-30T05:51:35.735Z"
+  },
+  {
+   "slug": "2027-01-01-coconut-leaves-as-goat-feed",
+   "title": "Coconut Leaves as Goat Feed",
+   "author": "Lucas Timothy",
+   "summary": "Coconut leaves make great goat feed",
+   "date": "2027-01-01",
+   "image": "/FarmBlog/images/1798768526604-1000017762.jpg",
+   "imageAlt": "Coconut leaves",
+   "draft": true,
+   "tags": [
+    "goat feed"
+   ],
+   "modified": "2027-01-01T01:56:41.296Z"
   }
  ]
 }
