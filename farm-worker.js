@@ -314,6 +314,12 @@ function changeMap(old, action, body) {
   const item = old.find((f) => f.id === body.id);
   if (!item) throw new Fail(404, 'That item was already deleted. Reload the page.');
   if (action === 'mapDelete') return { features: old.filter((f) => f !== item), what: 'delete ' + item.properties.name };
+  if (action === 'mapShape') {       // new corners for an existing shape
+    if (item.geometry.type !== 'Polygon') throw new Fail(400, 'That is not a shape.');
+    const checked = checkFeature({ name: item.properties.name, type: 'Polygon', coordinates: [body.ring] });
+    const edited = Object.assign({}, item, { geometry: checked.geometry });
+    return { features: old.map((f) => (f === item ? edited : f)), what: 'edit ' + item.properties.name };
+  }
   if (item.geometry.type !== 'Point' || !isSpot(body.coordinates)) throw new Fail(400, 'That position is not valid.');
   const moved = Object.assign({}, item, { geometry: { type: 'Point', coordinates: body.coordinates } });
   return { features: old.map((f) => (f === item ? moved : f)), what: 'move ' + item.properties.name };
@@ -521,7 +527,7 @@ export default {
         return send(200, { features: await loadMap(env, repo) });
       }
 
-      if (action === 'mapAdd' || action === 'mapDelete' || action === 'mapMove') {
+      if (action === 'mapAdd' || action === 'mapDelete' || action === 'mapMove' || action === 'mapShape') {
         let result = null;
         await withRepo(env, async (repo) => {
           result = changeMap(await loadMap(env, repo), action, body);

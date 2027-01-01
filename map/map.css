@@ -17,3 +17,17 @@
 #fm-preview { display: block; max-width: 100%; max-height: 220px; margin: 0 0 .75rem; border-radius: 8px; }
 label.fm-pick { display: inline-block; min-height: 48px; margin: 0 .5rem .75rem 0; padding: .65rem 1rem; border: 1px solid #8fa0b0; border-radius: 8px; }
 label.fm-pick input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+
+/* full-screen shape editor */
+#fm-edit { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column; background: #fff; }
+#fm-edit.fm-away { display: none; }
+.fm-edit-top { padding: .5rem 1rem; }
+#fm-edit-area { font-size: 1.2rem; font-weight: 700; }
+#fm-edit-map { flex: 1; min-height: 0; }
+#fm-edit-map img.leaflet-tile { max-width: none; }
+.fm-edit-bottom { display: flex; gap: .75rem; padding: .6rem 1rem calc(.6rem + env(safe-area-inset-bottom)); }
+.fm-edit-bottom button { flex: 1; }
+/* see-through circle with a dot in the middle, so the corner stays visible */
+.fm-handle { border: 3px solid #00e5ff; border-radius: 50%; background: rgba(0,229,255,.15); }
+.fm-handle::after { content: ''; position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px; border-radius: 50%; background: #fff; }
+.fm-len span { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; padding: 0 .35rem; border-radius: 6px; background: rgba(0,0,0,.75); color: #fff; font-size: .85rem; font-weight: 700; }

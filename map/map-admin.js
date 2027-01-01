@@ -120,9 +120,11 @@
     if (r.status === 401) {                 // sign-in lasts about an hour: ask again, then carry on
       say('Please sign in again to continue.');
       $('fm-signin').hidden = false;
+      $('fm-edit').classList.add('fm-away');      // let the sign-in button be seen
       $('fm-signin').scrollIntoView();
       await new Promise((res) => { waitingForSignIn = res; google.accounts.id.prompt(); });
       r = await call();
+      $('fm-edit').classList.remove('fm-away');
     }
     let j = {};
     try { j = await r.json(); } catch (e) { /* no JSON */ }
@@ -207,9 +209,95 @@
       map.closePopup();
       change('mapDelete', { id: f.id });
     });
+    const ed = document.createElement('button');
+    ed.type = 'button';
+    ed.textContent = 'Edit';
+    ed.addEventListener('click', () => openEditor(f));
+    box.appendChild(ed);
     box.appendChild(b);
     fm.pickShape(layer, at, box);
   }
+
+  /* ---------- editing a shape: drag its corners ---------- */
+
+  let editMap = null;
+  let editGroup = null;
+  let editing = null;        // { id, ring, changed }  (ring without the repeated first corner)
+
+  function openEditor(f) {
+    map.closePopup();
+    editing = { id: f.id, ring: f.geometry.coordinates[0].slice(0, -1), changed: false };
+    $('fm-edit').hidden = false;
+    document.body.style.overflow = 'hidden';
+    $('fm-edit-name').textContent = f.properties.name;
+    $('fm-edit-msg').textContent = 'Drag a circle to move that corner.';
+
+    if (!editMap) {
+      editMap = L.map('fm-edit-map', { maxZoom: 24, zoomSnap: 0.25 });
+      L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+        { maxZoom: 24, maxNativeZoom: 18, attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics' }).addTo(editMap);
+      L.control.scale({ imperial: false }).addTo(editMap);
+      editGroup = L.layerGroup().addTo(editMap);
+      editMap.on('zoomend', () => { if (editing && editing.label) editing.label(); });
+    }
+    editMap.invalidateSize();
+    editGroup.clearLayers();
+
+    const points = editing.ring.map(fm.toLatLng);
+    editMap.fitBounds(points, { padding: [50, 50], maxZoom: 23, animate: false });
+    const shape = L.polygon(points, { color: '#ffd60a', weight: 3, fillOpacity: 0.15, interactive: false }).addTo(editGroup);
+    const lengths = L.layerGroup().addTo(editGroup);
+
+    // the area, and the length of each side
+    editing.label = () => {
+      const closed = editing.ring.concat([editing.ring[0]]);
+      $('fm-edit-area').textContent = fm.areaText(fm.area(closed));
+      lengths.clearLayers();
+      for (let i = 1; i < closed.length; i++) {
+        const p = fm.toLatLng(closed[i - 1]), q = fm.toLatLng(closed[i]);
+        // on a side too short on screen a label would cover the corners: zoom in to see it
+        if (editMap.latLngToContainerPoint(p).distanceTo(editMap.latLngToContainerPoint(q)) < 55) continue;
+        const span = document.createElement('span');
+        span.textContent = editMap.distance(p, q).toFixed(1) + ' m';
+        L.marker([(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], {
+          interactive: false, icon: L.divIcon({ className: 'fm-len', html: span, iconSize: [0, 0] })
+        }).addTo(lengths);
+      }
+    };
+
+    points.forEach((p, i) => {
+      const handle = L.marker(p, {
+        draggable: true, autoPan: true,
+        icon: L.divIcon({ className: 'fm-handle', iconSize: [40, 40] })
+      }).addTo(editGroup);
+      handle.on('drag', () => {
+        const at = handle.getLatLng().wrap();
+        editing.ring[i] = [Number(at.lng.toFixed(7)), Number(at.lat.toFixed(7))];
+        editing.changed = true;
+        shape.setLatLngs(editing.ring.map(fm.toLatLng));
+        editing.label();
+      });
+    });
+    editing.label();
+  }
+
+  function closeEditor() {
+    editing = null;
+    $('fm-edit').hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  $('fm-edit-cancel').addEventListener('click', closeEditor);
+
+  $('fm-edit-ok').addEventListener('click', async () => {
+    if (!editing.changed) return closeEditor();
+    $('fm-edit-ok').disabled = $('fm-edit-cancel').disabled = true;
+    $('fm-edit-msg').textContent = 'Saving…';
+    const saved = await change('mapShape', { id: editing.id, ring: editing.ring.concat([editing.ring[0]]) });
+    $('fm-edit-ok').disabled = $('fm-edit-cancel').disabled = false;
+    if (saved) closeEditor();
+    else $('fm-edit-msg').textContent = $('fm-status').textContent;   // stays open: tap OK to try again
+  });
 
   /* ---------- plants ---------- */
 

@@ -104,5 +104,5 @@ window.FarmMap = function () {
 
   const showPopup = (latlng, content) => L.popup({ minWidth: 200 }).setLatLng(latlng).setContent(content).openOn(map);
 
-  return { map: map, draw: draw, fitAll: fitAll, popup: popup, showPopup: showPopup, pickShape: pickShape, previews: previews, toLatLng: toLatLng };
+  return { map: map, draw: draw, fitAll: fitAll, popup: popup, showPopup: showPopup, pickShape: pickShape, previews: previews, area: area, areaText: areaText, toLatLng: toLatLng };
 };
