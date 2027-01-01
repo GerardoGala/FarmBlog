@@ -19,6 +19,22 @@ window.FarmMap = function () {
 
   const photoUrl = (path) => previews[path] || '../images/' + path.split('/').pop();
 
+  // area of a closed ring of [lng, lat] on the round Earth, in square metres
+  function area(ring) {
+    const rad = Math.PI / 180;
+    let sum = 0;
+    for (let i = 1; i < ring.length; i++) {
+      const a = ring[i - 1], b = ring[i];
+      sum += (b[0] - a[0]) * rad * (2 + Math.sin(a[1] * rad) + Math.sin(b[1] * rad));
+    }
+    return Math.abs(sum * 6378137 * 6378137 / 2);
+  }
+
+  function areaText(m2) {
+    const whole = Math.round(m2).toLocaleString('en-US') + ' m²';
+    return m2 < 1000 ? 'Area: about ' + whole : 'Area: about ' + whole + ' (' + (m2 / 10000).toFixed(2) + ' hectares)';
+  }
+
   function popup(f) {
     const box = document.createElement('div');
     box.className = 'fm-popup';
@@ -32,6 +48,11 @@ window.FarmMap = function () {
     const name = document.createElement('strong');
     name.textContent = f.properties.name;      // textContent: a name can never run as code
     box.appendChild(name);
+    if (f.geometry.type === 'Polygon') {
+      const a = document.createElement('div');
+      a.textContent = areaText(area(f.geometry.coordinates[0]));
+      box.appendChild(a);
+    }
     return box;
   }
 

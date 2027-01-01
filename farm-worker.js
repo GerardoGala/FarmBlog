@@ -10,7 +10,7 @@
       index.html          the blog listing and post count
       sitemap.xml         the sitemap
       posts.json          the list of posts (used by the editor)
-  - Saves the farm boundary and plants (map/admin.html) into map/map.json.
+  - Saves the farm shapes and plants (map/admin.html) into map/map.json.
   - Writes only into the FarmBlog repository.
 
   ONE PLACE TO CHANGE THE ADDRESS
@@ -46,7 +46,7 @@ const TEMPLATE = 'template.html';
 const INDEX_PATH = 'index.html';
 const MAP_PATH = 'map/map.json';
 const MAX_FEATURES = 2000;
-const MAX_CORNERS = 300;
+const MAX_CORNERS = 500;
 const SITEMAP_PATH = 'sitemap.xml';
 const INDEX_DESCRIPTION = "Stories, tips and news from Jacob's Coconut Farm.";
 const IMAGE_RE = new RegExp('^' + BASE + '/images/[A-Za-z0-9._-]{1,120}$');
@@ -286,7 +286,7 @@ const mapText = (features) => '{"type":"FeatureCollection","features":[\n' +
 const isSpot = (c) => Array.isArray(c) && c.length === 2 && c.every((n) => Number.isFinite(n)) &&
   Math.abs(c[0]) <= 180 && Math.abs(c[1]) <= 90;
 
-// a plant is a Point [lng, lat] with a photo; the boundary is one closed Polygon
+// a plant is a Point [lng, lat] with a photo; a shape is a named, closed Polygon
 function checkFeature(f) {
   const name = f && typeof f.name === 'string' ? f.name.replace(/\s+/g, ' ').trim() : '';
   if (!name || name.length > 60) throw new Fail(400, 'The name needs 1 to 60 characters.');
@@ -299,7 +299,7 @@ function checkFeature(f) {
   } else {
     const ring = f.type === 'Polygon' && Array.isArray(c) && c.length === 1 ? c[0] : null;
     if (!Array.isArray(ring) || ring.length < 4 || ring.length > MAX_CORNERS || !ring.every(isSpot) ||
-        String(ring[0]) !== String(ring[ring.length - 1])) throw new Fail(400, 'The boundary needs at least 3 corners.');
+        String(ring[0]) !== String(ring[ring.length - 1])) throw new Fail(400, 'A shape needs at least 3 corners.');
   }
   return { type: 'Feature', id: crypto.randomUUID(), properties: properties, geometry: { type: f.type, coordinates: c } };
 }
@@ -309,9 +309,6 @@ function changeMap(old, action, body) {
   if (action === 'mapAdd') {
     const added = checkFeature(body.feature);
     if (old.length >= MAX_FEATURES) throw new Fail(400, 'The map is full.');
-    if (added.geometry.type === 'Polygon' && old.some((f) => f.geometry.type === 'Polygon')) {
-      throw new Fail(409, 'There is already a boundary. Delete it first.');
-    }
     return { features: old.concat(added), what: 'add ' + added.properties.name };
   }
   const item = old.find((f) => f.id === body.id);
